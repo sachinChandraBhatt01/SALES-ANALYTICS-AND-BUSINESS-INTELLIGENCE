@@ -20,6 +20,7 @@ const config = () => ({
   password: process.env.DB_PASSWORD || undefined,
   database: process.env.DB_NAME || "smart_sales_db",
   options: "-c timezone=UTC",  // every connection talks UTC
+  ...(process.env.DB_SSL === "1" ? { ssl: { rejectUnauthorized: false } } : {}),
 });
 
 // Turn "a = ? AND b = ?" into "a = $1 AND b = $2". A ? inside 'quoted text' is left alone.
@@ -81,7 +82,7 @@ function explain(err) {
   const msg = (err && err.message) || "";
   const c = config();
   if (code === "ECONNREFUSED" || code === "ETIMEDOUT" || code === "ENOTFOUND")
-    return `Cannot connect to PostgreSQL at ${c.host}:${c.port}. Start PostgreSQL first (Docker: docker compose up -d; Windows: start the "postgresql" service; Linux: sudo systemctl start postgresql; Mac: brew services start postgresql).`;
+     return `Cannot connect to PostgreSQL at ${c.host}:${c.port}. Start PostgreSQL first (Windows: start the "postgresql" service; Linux: sudo systemctl start postgresql; Mac: brew services start postgresql).`;
   if (code === "28P01" || code === "28000" || /client password must be a string/i.test(msg))
     return `PostgreSQL refused the user "${c.user}". Check DB_USER and DB_PASSWORD in the .env file (copy .env.example to .env if you have not yet).`;
   if (code === "3D000")

@@ -22,11 +22,13 @@ const FILES = ["01_schema.sql", "02_views.sql", "03_routines.sql", "04_triggers.
 async function setup({ log = console.log } = {}) {
   const name = db.config().database;
   // 1. connect to the built-in "postgres" database and create ours when it is missing (CREATE DATABASE has no IF not EXISTS)
-  const admin = await db.connectAdmin("postgres");
-  try {
-    const found = await admin.query("SELECT 1 FROM pg_database WHERE datname = $1", [name]);
-    if (!found.rowCount) await admin.query(`CREATE DATABASE ${db.ident(name)} ENCODING 'UTF8' TEMPLATE template0`);
-  } finally { await admin.end(); }
+    if (process.env.SKIP_CREATE_DB !== "1") {
+    const admin = await db.connectAdmin("postgres");
+    try {
+      const found = await admin.query("SELECT 1 FROM pg_database WHERE datname = $1", [name]);
+      if (!found.rowCount) await admin.query(`CREATE DATABASE ${db.ident(name)} ENCODING 'UTF8' TEMPLATE template0`);
+    } finally { await admin.end(); }
+  }
   // 2. connect to our database and run the four .sql files. PostgreSQL accepts a whole file in one query() call.
   const conn = await db.connectAdmin(name);
   try {

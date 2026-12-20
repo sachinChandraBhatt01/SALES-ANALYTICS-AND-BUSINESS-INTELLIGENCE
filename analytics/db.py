@@ -75,7 +75,7 @@ def connect():
     try:
         # options="-c timezone=UTC": every connection talks UTC (same as the Node server)
         return psycopg2.connect(host=c["host"], port=c["port"], user=c["user"], password=c["password"] or None,
-                                dbname=c["database"], connect_timeout=5, options="-c timezone=UTC")
+                                dbname=c["database"], connect_timeout=5, options="-c timezone=UTC", sslmode="require" if os.environ.get("DB_SSL") == "1" else "prefer")
     except psycopg2.OperationalError as e:
         msg = str(e)
         if "password authentication failed" in msg or "no password supplied" in msg:

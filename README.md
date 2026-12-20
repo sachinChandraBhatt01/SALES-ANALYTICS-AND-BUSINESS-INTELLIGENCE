@@ -99,7 +99,7 @@ Note: when cost is worked out as revenue - profit, it contains whatever your pro
 
 ## How to run it
 
-You need Node.js 18+, Python 3.10+ and PostgreSQL 13+. For PostgreSQL you can use the normal installer, `sudo apt install postgresql` on Linux, or `docker compose up -d` (password is `ssa_pass`).
+You need Node.js 18+, Python 3.10+ and PostgreSQL 13+. For PostgreSQL you can use the normal installer, `sudo apt install postgresql`
 
 **1. Install dependencies**
 
