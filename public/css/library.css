@@ -1,0 +1,123 @@
+/* ==========================================================================
+   My Library + SQL Explorer. Uses only the design tokens from style.css, so
+   light / dark theme and the indigo-violet look apply automatically.
+   ========================================================================== */
+
+/* Page switching: body[data-page] = analysis | library | sql */
+.page { display: none; }
+body[data-page="library"] #page-library, body[data-page="sql"] #page-sql { display: block; }
+body[data-page="library"] #upload, body[data-page="library"] #mapping, body[data-page="library"] #dashboard,
+body[data-page="sql"] #upload, body[data-page="sql"] #mapping, body[data-page="sql"] #dashboard,
+body[data-page="library"] #filterbar, body[data-page="sql"] #filterbar,
+body[data-page="library"] #exportWrap, body[data-page="sql"] #exportWrap,
+body[data-page="library"] #datasetChip, body[data-page="sql"] #datasetChip { display: none !important; }
+.nav-title.first { padding-top: 4px; }
+.sidebar nav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); }
+
+/* Page header */
+.page-hero { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.page-hero h2 { margin: 0 0 2px; font-size: 1.35rem; }
+.page-hero p { margin: 0; }
+.db-pill { display: inline-flex; align-items: center; gap: 7px; padding: 4px 12px; border-radius: 20px; font-size: .8rem; font-weight: 600; background: var(--ok-soft); color: var(--ok); }
+.db-pill .ic { width: 15px; height: 15px; }
+
+/* Library */
+.stat-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; box-shadow: var(--shadow); min-width: 0; }
+.stat b { display: block; font-size: 1.45rem; letter-spacing: -.01em; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.stat span { font-size: .78rem; color: var(--muted); font-weight: 600; }
+.lib-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 16px; }
+.lib-card { display: flex; flex-direction: column; gap: 12px; padding: 16px; transition: border-color .15s, transform .15s, box-shadow .15s; }
+.lib-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.lib-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.lib-top h3 { margin: 0 0 4px; font-size: 1.02rem; overflow-wrap: anywhere; }
+.lib-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { font-size: .72rem; font-weight: 600; padding: 2px 9px; border-radius: 20px; background: var(--surface2); color: var(--muted); white-space: nowrap; }
+.tag.accent { background: var(--accent-soft); color: var(--accent); }
+.tag.ok { background: var(--ok-soft); color: var(--ok); }
+.tag.warn { background: var(--warn-soft); color: var(--warn); }
+.tag.err { background: var(--err-soft); color: var(--err); }
+.health { --p: 0; --c: var(--accent); width: 52px; height: 52px; border-radius: 50%; flex: none; display: grid; place-items: center; position: relative;
+  background: conic-gradient(var(--c) calc(var(--p) * 1%), var(--surface2) 0); }
+.health::before { content: ""; position: absolute; inset: 5px; border-radius: 50%; background: var(--surface); }
+.health b { position: relative; font-size: .95rem; font-variant-numeric: tabular-nums; }
+.health.ok { --c: var(--ok); } .health.warn { --c: var(--warn); } .health.err { --c: var(--err); } .health.na { --c: var(--line); }
+.lib-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 0; }
+.lib-metrics div { background: var(--surface2); border-radius: 10px; padding: 8px 10px; min-width: 0; }
+.lib-metrics dt { font-size: .68rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 600; }
+.lib-metrics dd { margin: 2px 0 0; font-weight: 700; font-size: .95rem; font-variant-numeric: tabular-nums; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lib-meta { font-size: .78rem; color: var(--muted); margin: 0; }
+.lib-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.btn.danger { color: var(--err); }
+.btn.danger:hover { border-color: var(--err); background: var(--err-soft); }
+.lib-empty { text-align: center; padding: 48px 18px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.lib-empty .ic { width: 44px; height: 44px; color: var(--muted); }
+
+/* Details dialog */
+.dlg.wide { max-width: 880px; }
+.dlg .field textarea { width: 100%; padding: 9px 11px; min-height: 80px; border: 1px solid var(--line); border-radius: 9px; background: var(--bg); color: var(--ink); font: inherit; resize: vertical; }
+.dlg .field textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 20%, transparent); }
+.dlg .field { margin-bottom: 12px; }
+.dlg .field label { display: block; font-size: .85rem; font-weight: 600; margin-bottom: 4px; }
+.kv { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; font-size: .86rem; margin: 0; }
+.kv dt { color: var(--muted); } .kv dd { margin: 0; overflow-wrap: anywhere; }
+.row-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.row-item { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); flex-wrap: wrap; }
+.row-item .grow { flex: 1; min-width: 200px; }
+.row-item strong { display: block; font-size: .92rem; overflow-wrap: anywhere; }
+.row-item .sub { font-size: .78rem; color: var(--muted); }
+.row-item .acts { display: flex; gap: 6px; }
+.dlg details { border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; margin-top: 8px; }
+.dlg details summary { cursor: pointer; font-weight: 600; font-size: .9rem; }
+.dlg details ul { margin: 8px 0 2px; padding-left: 18px; font-size: .86rem; }
+.dlg details li { margin-bottom: 4px; }
+.verify { margin-top: 10px; }
+.verify table td.ok { color: var(--ok); font-weight: 700; } .verify table td.bad { color: var(--err); font-weight: 700; }
+
+/* SQL Explorer */
+.sql-bar { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: flex-end; margin-bottom: 14px; }
+.sql-bar label { display: block; font-size: .78rem; font-weight: 600; color: var(--muted); margin-bottom: 3px; }
+.sql-bar select { min-height: 38px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--ink); font: inherit; max-width: 100%; }
+.sql-layout { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 16px; align-items: start; }
+.sql-list { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px; max-height: 72vh; overflow-y: auto; position: sticky; top: 76px; }
+.sql-list h5 { margin: 10px 8px 4px; font-size: .68rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.sql-list h5:first-child { margin-top: 4px; }
+.sql-list button { display: block; width: 100%; text-align: left; border: 0; background: none; color: var(--ink); padding: 7px 10px; border-radius: 8px; font: inherit; font-size: .86rem; cursor: pointer; }
+.sql-list button:hover { background: var(--surface2); }
+.sql-list button[aria-current="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.sql-main h3 { font-size: 1.1rem; margin-bottom: 4px; }
+.sql-q { font-weight: 600; margin: 0 0 6px; }
+.sql-explain { color: var(--muted); font-size: .88rem; margin-bottom: 10px; }
+.sql-code { margin: 0; padding: 14px 16px; background: var(--surface2); border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; font: 500 .82rem/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; color: var(--ink); tab-size: 2; }
+.sql-code .k { color: var(--accent); font-weight: 700; } .sql-code .f { color: var(--accent-2); }
+.sql-code .s { color: var(--ok); } .sql-code .n { color: var(--warn); } .sql-code .c { color: var(--muted); font-style: italic; } .sql-code .v { color: var(--info); }
+.sql-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 14px; }
+.sql-meta { font-size: .82rem; color: var(--muted); }
+.sql-result { max-height: 420px; overflow: auto; border: 1px solid var(--line); border-radius: 12px; }
+.sql-result table { margin: 0; }
+.sql-result th { position: sticky; top: 0; background: var(--surface2); z-index: 1; }
+.sql-result td.num, .sql-result th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.sql-result td.nul { color: var(--muted); font-style: italic; }
+
+/* Database design tab */
+.schema-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; margin-top: 14px; }
+.schema-card { padding: 14px; }
+.schema-card h4 { margin: 0 0 2px; font-size: .98rem; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.schema-card .cmt { font-size: .78rem; color: var(--muted); margin: 0 0 8px; }
+.schema-card table { font-size: .78rem; }
+.schema-card td { padding: 3px 6px; }
+.key { display: inline-block; font-size: .64rem; font-weight: 700; padding: 1px 6px; border-radius: 6px; margin-left: 4px; vertical-align: middle; }
+.key.pk { background: var(--warn-soft); color: var(--warn); } .key.fk { background: var(--info-soft); color: var(--info); } .key.uq { background: var(--ok-soft); color: var(--ok); }
+.er-box { text-align: center; padding: 10px; overflow-x: auto; }
+.er-box img { max-width: 100%; height: auto; min-width: 760px; }
+.obj-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+
+@media (max-width: 1100px) { .stat-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .sql-layout { grid-template-columns: 1fr; } .sql-list { position: static; max-height: 260px; } }
+@media (max-width: 680px) {
+  .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lib-grid, .schema-grid { grid-template-columns: 1fr; }
+  .lib-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lib-actions .btn { flex: 1 1 auto; min-height: 42px; }
+}
+@media print { .page { display: none !important; } }

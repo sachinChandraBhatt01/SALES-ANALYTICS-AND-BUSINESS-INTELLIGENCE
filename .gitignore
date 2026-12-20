@@ -1,0 +1,68 @@
+# ============================================================
+# SALES ANALYTICS AND BUSINESS INTELLIGENCE - .gitignore
+# ============================================================
+
+# --- Secrets (keep .env.example, ignore real env files) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Dependencies / environments (recreated by npm install / pip install) ---
+node_modules/
+venv/
+.venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# --- Node ---
+npm-debug.log*
+coverage/
+.nyc_output/
+
+# --- Runtime data and generated output ---
+data/
+uploads/
+tmp/
+*.tmp
+*.log
+reports_out/
+*.pdf
+*.zip
+tests/browser/shots/
+smart_sales_test*
+
+# --- Not needed by the college / not for GitHub ---
+docs/screenshots/
+docs/results_synthetic.json
+docs/DEMO_AND_VIVA.md
+private/
+viva/
+*.docx
+*.pptx
+
+# --- Editor and OS junk ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- AI assistant / tool files ---
+.claude/
+CLAUDE.md
+.cursor/
+.cursorrules
+.aider*
+.github/copilot-instructions.md
+.continue/
+.codeium/

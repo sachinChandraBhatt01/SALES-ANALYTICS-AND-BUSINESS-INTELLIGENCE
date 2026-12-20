@@ -1,0 +1,738 @@
+Order ID,Order Date,Product,Category,Region,Qty,Unit Price,Sales Amount,Profit
+ORD5663,2024-06-01,Backpack,Accessories,West,1,1800,1800,720.0
+ORD5594,2024-04-20,Office Chair,Furniture,South,3,7800,23400,7020.0
+ORD5148,2023-09-13,Headphones,Electronics,North,12kg,2500,2500,1125.0
+ORD5667,2024-06-02,Laptop,Electronics,North,1,32000,32000,7040.0
+ORD5577,2024-04-11,Laptop,Electronics,North,5,32000,240000,35200.0
+ORD5084,2023-08-13,Laptop,Electronics,East,abc,32000,96000,21120.0
+ORD5028,2023-07-16,Notebook Pack,Stationery,East,2,250,500,275.0
+ORD5561,2024-04-03,Headphones,Electronics,East,5,2500,12500,5625.0
+ORD5583,2024-04-13,Backpack,Accessories,East,3,1800,5400,2160.0
+ORD5494,2024-03-01,Office Chair,Furniture,South,3,7800,23400,7020.0
+ORD5108,2023-08-23,Notebook Pack,Stationery,West,2,250,500,275.0
+ORD5310,2023-12-01,Desk Lamp,Furniture,West,4,900,5400,1800.0
+ORD5283,2023-11-16,Backpack,Accessories,North,4,1800,7200,2880.0
+ORD5299,2023-11-25,Headphones,Electronics,South,2,2500,5000,2250.0
+ORD5267,31/02/2024,Laptop ,Electronics,West,4,32000,128000,28160.0
+ORD5329,2023-12-12,Laptop,Electronics,West,4,32000,128000,28160.0
+ORD5117,2023-08-30,Headphones,Electronics,,5,2500,12500,5625.0
+ORD5512,2024-03-10,Desk Lamp,Furniture,East,4,900,3600,1800.0
+ORD5037,2023-07-20,Headphones,Electronics,South,1,2500,2500,1125.0
+ORD5261,2023-11-06,Laptop,Electronics,South,3,32000,96000,21120.0
+ORD5178,2023-09-25,Desk Lamp,Furniture,South,1,900,900,450.0
+ORD5433,2024-02-01,Headphones,Electronics,North,5,2500,12500,5625.0
+ORD5395,2024-01-12,Headphones,Electronics,North,3,2500,7500,3375.0
+ORD5671,2024-06-04,Backpack,Accessories,South,2,1800,3600,1440.0
+ORD5620,2024-05-06,Headphones,Electronics,West,4,2500,10000,4500.0
+ORD5713,2024-06-24,Desk Lamp,Furniture,South,5,900,4500,2250.0
+ORD5388,2024-01-10,Backpack,Accessories,North,5,1800,9000,3600.0
+ORD5615,2024-05-04,Headphones,Electronics,East,4,2500,10000,4500.0
+ORD5278,2023-11-14,Office Chair,Furniture,South,5,7800,39000,11700.0
+ORD5553,2024-03-31,Backpack,Accessories,West,3,1800,5400,2160.0
+ORD5505,2024-03-05,Backpack,Accessories,West,1,1800,1800,720.0
+ORD5681,2024-06-08,Desk Lamp,Furniture,South,4,900,3600,1800.0
+ORD5492,2024-02-29,Notebook Pack,,West,3,250,750,412.5
+ORD5530,2024-03-19,Notebook Pack,Stationery,East,4,250,1000,550.0
+ORD5439,2024-02-03,Office Chair,Furniture,West,3,7800,23400,7020.0
+ORD5250,2023-10-31,Office Chair,Furniture,East,1,7800,7800,2340.0
+ORD5568,2024-04-07,Backpack,Accessories,West,1,1800,1800,720.0
+ORD5383,2024-01-07,Desk Lamp,Furniture,East,3,900,2700,1350.0
+ORD5023,2023-07-13,Backpack,Accessories,North,5,1800,9000,3600.0
+ORD5450,2024-02-08,Backpack,Accessories,North,5,1800,9000,3600.0
+ORD5479,2024-02-23,Notebook Pack,Stationery,South,2,250,500,275.0
+ORD5541,2024-03-24,Laptop,Electronics,South,2,32000,64000,14080.0
+ORD5071,2023-08-05,Notebook Pack,Stationery,North,2,250,500,275.0
+ORD5132,2023-09-05,Notebook Pack,Stationery,West,2,250,500,275.0
+ORD5653,2024-05-27,Laptop,Electronics,West,3,32000,96000,21120.0
+ORD5665,2024-06-02,Headphones,Electronics,East,5,2500,12500,5625.0
+ORD5457,2024-02-11,Notebook Pack,Stationery,East,5,250,,687.5
+ORD5652,2024-05-27,Headphones,Electronics,South,4,2500,10000,4500.0
+ORD5416,2024-01-21,Backpack,Accessories,West,1,1800,1800,720.0
+ORD5448,2024-02-07,Office Chair,Furniture,North,5,7800,39000,11700.0
+ORD5413,2024-01-20,Notebook Pack,Stationery,West,4,250,1000,550.0
+ORD5258,2023-11-04,Office Chair,Furniture,East,5,7800,39000,11700.0
+ORD5629,2024-05-11,Laptop,Electronics,West,2,32000,64000,14080.0
+ORD5355,2023-12-25,Headphones,Electronics,West,4,2500,10000,4500.0
+ORD5353,2023-12-24,laptop,Electronics,North,4,32000,128000,28160.0
+ORD5104,2023-08-21,Notebook Pack,Stationery,West,5,250,1250,687.5
+ORD5239,2023-10-26,Office Chair,,East,3,7800,23400,7020.0
+ORD5419,2024-01-23,Office Chair,,West,5,7800,39000,11700.0
+ORD5322,2023-12-09,Laptop ,Electronics,West,2,32000,64000,14080.0
+ORD5012,2023-07-07,Laptop ,Electronics,East,5,32000,160000,35200.0
+ORD5134,2023-09-06,Office Chair,Furniture,South,1,7800,7800,2340.0
+ORD5370,2023-12-31,Laptop,Electronics,North,2,32000,64000,14080.0
+ORD5575,2024-04-10,Office Chair,Furniture,North,1,7800,7800,2340.0
+ORD5424,2024-01-26,Desk Lamp,Furniture,West,5,900,4500,2250.0
+ORD5212,yesterday,Laptop,Electronics,North,2,32000,64000,14080.0
+ORD5440,2024-02-04,Office Chair,Furniture,West,2,7800,15600,4680.0
+ORD5331,2023-12-13,Headphones,Electronics,West,1,2500,2500,1125.0
+ORD5281,2023-11-15,Office Chair,Furniture,South,2,7800,15600,4680.0
+ORD5554,2024-03-31,Headphones,Electronics,East,5,2500,12500,5625.0
+ORD5349,2023-12-23,Notebook Pack,Stationery,West,2,250,500,275.0
+ORD5228,2023-10-20,Office Chair,,West,5,7800,39000,11700.0
+ORD5704,2024-06-19,Desk Lamp,Furniture,East,3,900,2700,1350.0
+ORD5421,2024-01-24,Office Chair,Furniture,East,5,7800,39000,11700.0
+ORD5346,2023-12-21,Headphones,Electronics,West,2,2500,5000,2250.0
+ORD5405,2024-01-16,Office Chair,Furniture,North,1,7800,7800,2340.0
+ORD5072,2023-08-06,Headphones,Electronics,South,5,2500,12500,5625.0
+ORD5300,2023-11-26,Desk Lamp,Furniture,East,5,900,4500,2250.0
+ORD5613,2024-05-03,Backpack,Accessories,North,4,1800,7200,2880.0
+ORD5296,2023-11-23,laptop,Electronics,East,4,32000,128000,28160.0
+ORD5143,2023-09-10,Office Chair,Furniture,East,4,7800,31200,9360.0
+ORD5344,2023-12-19,Laptop,Electronics,East,2,32000,64000,14080.0
+ORD5572,2024-04-09,Office Chair,Furniture,East,3,7800,23400,7020.0
+ORD5358,2023-12-26,Notebook Pack,Stationery,North,3,250,750,412.5
+ORD5359,2023-12-27,Desk Lamp,Furniture,North,2,900,1800,900.0
+ORD5363,2023-12-29,Desk Lamp,Furniture,South,5,900,4500,2250.0
+ORD5625,2024-05-10,Notebook Pack,Stationery,North,4,250,1000,550.0
+ORD5097,2023-08-19,Office Chair,Furniture,East,2,7800,15600,4680.0
+ORD5633,2024-05-15,Headphones,Electronics,South,5,2500,12500,5625.0
+ORD5721,2024-06-29,Office Chair,Furniture,South,3,7800,23400,7020.0
+ORD5517,2024-03-12,Notebook Pack,Stationery,East,12kg,250,1250,687.5
+ORD5033,2023-07-18,Backpack,Accessories,East,2,1800,3600,1440.0
+ORD5426,2024-01-27,Notebook Pack,Stationery,South,2,250,500,275.0
+ORD5626,2024-05-10,Backpack,Accessories,North,3,1800,5400,2160.0
+ORD5604,2024-04-25,Notebook Pack,Stationery,East,5,250,1250,687.5
+ORD5694,2024-06-15,laptop,Electronics,West,5,32000,160000,35200.0
+ORD5066,2023-08-04,Notebook Pack,Stationery,North,4,250,1000,550.0
+ORD5682,2024-06-09,Backpack,Accessories,West,4,1800,7200,2880.0
+ORD5151,2023-09-14,Laptop,Electronics,North,4,32000,128000,28160.0
+ORD5003,2023-07-02,Backpack,Accessories,North,5,1800,9000,3600.0
+ORD5193,2023-10-01,Backpack,Accessories,North,4,1800,7200,2880.0
+ORD5711,2024-06-23,Notebook Pack,Stationery,South,5,250,1250,687.5
+ORD5536,2024-03-23,Desk Lamp,Furniture,North,4,900,3600,1800.0
+ORD5312,2023-12-02,Office Chair,Furniture,South,2,7800,15600,4680.0
+ORD5052,2023-07-28,Desk Lamp,Furniture,West,3,900,2700,1350.0
+ORD5614,2024-05-03,Notebook Pack,Stationery,West,4,250,1000,550.0
+ORD5420,2024-01-23,Laptop,Electronics,North,4,32000,128000,28160.0
+ORD5236,2023-10-25,Backpack,Accessories,South,2,1800,3600,1440.0
+ORD5407,2024-01-17,Desk Lamp,Furniture,West,1,900,900,450.0
+ORD5166,2023-09-20,Desk Lamp,Furniture,,1,900,900,450.0
+ORD5427,2024-01-27,Backpack,Accessories,South,4,1800,7200,2880.0
+ORD5208,2023-10-11,Desk Lamp,Furniture,East,4,900,3600,1800.0
+ORD5196,2023-10-04,Office Chair,Furniture,,4,7800,31200,9360.0
+ORD5273,2023-11-12,Headphones,Electronics,South,3,2500,7500,3375.0
+ORD5564,2024-04-05,Office Chair,Furniture,North,5,7800,39000,11700.0
+ORD5647,2024-05-24,Notebook Pack,Stationery,South,1,250,250,137.5
+ORD5386,2024-01-09,Notebook Pack,Stationery,North,2,250,500,275.0
+ORD5131,2023-09-05,Office Chair,Furniture,North,2,7800,15600,4680.0
+ORD5463,2024-02-14,Headphones,Electronics,South,5,2500,12500,5625.0
+ORD5045,2023-07-23,Headphones,Electronics,East,1,2500,2500,1125.0
+ORD5302,2023-11-28,Headphones,Electronics,South,5,2500,12500,5625.0
+ORD5123,2023-09-02,Backpack,Accessories,West,3,1800,5400,2160.0
+ORD5342,2023-12-19,Desk Lamp,Furniture,East,3,900,2700,1350.0
+ORD5120,2023-08-31,Backpack,Accessories,North,2,1800,3600,1440.0
+ORD5042,2023-07-22,Desk Lamp,Furniture,West,1,900,900,450.0
+ORD5089,2023-08-15,Headphones,Electronics,South,4,2500,10000,4500.0
+ORD5454,2024-02-10,Desk Lamp,Furniture,North,5,900,4500,2250.0
+ORD5293,2023-11-22,Desk Lamp,Furniture,North,1,900,900,450.0
+ORD5207,2023-10-11,Notebook Pack,Stationery,West,2,250,500,275.0
+ORD5688,2024-06-12,Notebook Pack,Stationery,North,4,250,1000,550.0
+ORD5417,2024-01-21,Notebook Pack,Stationery,East,1,250,250,137.5
+ORD5356,2023-12-26,Headphones,Electronics,East,4,2500,10000,4500.0
+ORD5035,2023-07-19,Desk Lamp,Furniture,West,4,900,3600,1800.0
+ORD5404,2024-01-16,Office Chair,Furniture,West,3,7800,23400,7020.0
+ORD5684,2024-06-10,Notebook Pack,Stationery,North,1,250,250,137.5
+ORD5007,2023-07-05,Backpack,Accessories,South,3,1800,5400,2160.0
+ORD5347,2023-12-22,Desk Lamp,,North,5,900,4500,2250.0
+ORD5040,2023-07-21,Notebook Pack,Stationery,South,1,250,250,137.5
+ORD5537,2024-03-23,Desk Lamp,Furniture,North,3,900,2700,1350.0
+ORD5121,2023-09-01,Headphones,Electronics,North,4,2500,10000,4500.0
+ORD5099,2023-08-19,Headphones,Electronics,North,4,2500,10000,4500.0
+ORD5571,2024-04-08,Headphones,Electronics,North,5,2500,12500,5625.0
+ORD5384,2024-01-08,Office Chair,Furniture,West,1,7800,7800,2340.0
+ORD5617,2024-05-04,Office Chair,Furniture,West,1,7800,7800,2340.0
+ORD5493,2024-03-01,Headphones,Electronics,South,4,2500,10000,4500.0
+ORD5124,2023-09-02,Headphones,Electronics,West,1,2500,2500,1125.0
+ORD5279,2023-11-14,Headphones,Electronics,West,3,2500,7500,3375.0
+ORD5644,2024-05-23,Office Chair,Furniture,East,2,7800,,4680.0
+ORD5600,2024-04-24,Headphones,Electronics,West,5,2500,12500,5625.0
+ORD5546,2024-03-26,Office Chair,Furniture,West,4,7800,31200,9360.0
+ORD5141,2023-09-09,Headphones,Electronics,East,4,2500,10000,4500.0
+ORD5489,2024-02-28,Desk Lamp,Furniture,South,2,900,1800,900.0
+ORD5021,2023-07-12,Laptop,Electronics,West,4,32000,128000,28160.0
+ORD5674,2024-06-05,Office Chair,Furniture,East,4,7800,31200,9360.0
+ORD5636,2024-05-18,Backpack,Accessories,South,5,1800,9000,3600.0
+ORD5049,2023-07-26,Desk Lamp,Furniture,South,1,900,900,450.0
+ORD5630,2024-05-12,Desk Lamp,Furniture,West,4,900,3600,1800.0
+ORD5086,2023-08-14,Notebook Pack,Stationery,East,4,250,1000,550.0
+ORD5570,2024-04-08,Headphones,Electronics,West,4,2500,10000,4500.0
+ORD5247,2023-10-29,Backpack,Accessories,West,1,1800,1800,720.0
+ORD5163,2023-09-19,Notebook Pack,Stationery,South,1,250,250,137.5
+ORD5379,2024-01-05,Notebook Pack,Stationery,West,1,250,250,137.5
+ORD5176,2023-09-24,Office Chair,Furniture,South,3,7800,23400,7020.0
+ORD5498,2024-03-03,Headphones,Electronics,North,3,2500,11250,3375.0
+ORD5668,2024-06-03,Laptop,Electronics,East,1,32000,32000,7040.0
+ORD5673,2024-06-05,Notebook Pack,Stationery,North,3,250,1125,412.5
+ORD5354,2023-12-24,Notebook Pack,Stationery,North,4,250,1000,550.0
+ORD5692,2024-06-14,Desk Lamp,,West,2,900,1800,900.0
+ORD5275,2023-11-13,Headphones,,South,4,2500,10000,4500.0
+ORD5560,2024-04-03,Office Chair,Furniture,East,3,7800,23400,7020.0
+ORD5444,2024-02-05,Backpack,Accessories,South,3,1800,5400,2160.0
+ORD5515,2024-03-11,Backpack,Accessories,North,2,1800,3600,1440.0
+ORD5149,2023-09-13,Headphones,Electronics,West,0,2500,10000,4500.0
+ORD5595,2024-04-20,Laptop,Electronics,East,1,32000,32000,7040.0
+ORD5129,2023-09-04,Desk Lamp,Furniture,East,1,900,900,450.0
+ORD5445,2024-02-06,Notebook Pack,Stationery,East,5,250,1250,687.5
+ORD5309,2023-12-01,Backpack,Accessories,East,2,1800,3600,1440.0
+ORD5286,2023-11-18,Headphones,Electronics,South,5,2500,12500,5625.0
+ORD5423,2024-01-25,Notebook Pack,Stationery,West,1,250,250,137.5
+ORD5442,2024-02-04,Headphones,Electronics,,1,2500,2500,1125.0
+ORD5558,2024-04-02,Backpack,Accessories,South,4,1800,7200,2880.0
+ORD5360,2023-12-27,Desk Lamp,Furniture,North,3,900,2700,1350.0
+ORD5053,2023-07-28,Desk Lamp,Furniture,South,3,900,2700,1350.0
+ORD5319,2023-12-06,Laptop,Electronics,South,1,32000,32000,7040.0
+ORD5138,2023-09-08,Backpack,Accessories,West,3,1800,5400,2160.0
+ORD5502,2024-03-04,Backpack,Accessories,East,1,1800,1800,720.0
+ORD5612,2024-05-01,Laptop,Electronics,West,3,32000,96000,21120.0
+ORD5203,2023-10-09,Headphones,Electronics,East,1,2500,2500,1125.0
+ORD5467,2024-02-16,Laptop,Electronics,South,3,32000,96000,21120.0
+ORD5695,2024-06-15,Notebook Pack,Stationery,East,1,250,250,137.5
+ORD5441,2024-02-04,Desk Lamp,Furniture,South,5,900,4500,2250.0
+ORD5579,2024-04-11,Laptop,Electronics,North,5,32000,160000,35200.0
+ORD5285,2023-11-17,Headphones,Electronics,South,3,2500,7500,3375.0
+ORD5155,2023-09-15,Backpack,Accessories,North,1,1800,1800,720.0
+ORD5230,2023-10-21,Backpack,Accessories,North,3,1800,5400,2160.0
+ORD5631,2024-05-13,Backpack,Accessories,North,3,1800,5400,2160.0
+ORD5596,2024-04-22,Backpack,Accessories,South,3,1800,5400,2160.0
+ORD5472,2024-02-18,Notebook Pack,Stationery,,2,250,500,275.0
+ORD5369,2023-12-31,Notebook Pack,Stationery,East,1,250,250,137.5
+ORD5710,2024-06-23,Office Chair,Furniture,South,3,7800,23400,7020.0
+ORD5490,2024-02-28,Desk Lamp,,West,1,900,900,450.0
+ORD5050,2023-07-26,Backpack,Accessories,North,3,1800,5400,2160.0
+ORD5451,2024-02-09,Laptop,Electronics,South,5,32000,160000,35200.0
+ORD5232,2023-10-23,Backpack,,East,2,1800,3600,1440.0
+ORD5062,2023-08-02,Desk Lamp,Furniture,West,3,900,2700,1350.0
+ORD5475,2024-02-20,Desk Lamp,Furniture,East,4,900,3600,1800.0
+ORD5199,2023-10-06,Backpack,Accessories,North,abc,1800,7200,2880.0
+ORD5382,2024-01-07,Headphones,Electronics,East,1,2500,2500,1125.0
+ORD5488,2024-02-28,Headphones,,West,1,2500,2500,1125.0
+ORD5244,2023-10-28,Notebook Pack,Stationery,South,3,250,750,412.5
+ORD5436,2024-02-02,Headphones,Electronics,North,2,2500,5000,2250.0
+ORD5240,2023-10-26,Office Chair,Furniture,North,2,7800,15600,4680.0
+ORD5111,2023-08-26,Laptop,Electronics,North,4,32000,128000,28160.0
+ORD5253,2023-11-01,Headphones,Electronics,North,1,2500,2500,1125.0
+ORD5716,2024-06-25,Backpack,Accessories,North,4,1800,7200,2880.0
+ORD5696,2024-06-16,Office Chair,Furniture,East,3,7800,23400,7020.0
+ORD5518,2024-03-13,Desk Lamp,Furniture,North,2,900,1800,900.0
+ORD5657,2024-05-29,Laptop,Electronics,South,3,32000,96000,21120.0
+ORD5718,2024-06-27,Notebook Pack,Stationery,East,1,250,250,137.5
+ORD5295,2023-11-23,Office Chair,Furniture,North,2,7800,15600,4680.0
+ORD5599,2024-04-23,Notebook Pack,Stationery,East,3,250,750,412.5
+ORD5578,2024-04-11,Headphones,Electronics,East,2,2500,5000,2250.0
+ORD5698,2024-06-17,Notebook Pack,Stationery,South,5,250,1250,687.5
+ORD5317,2023-12-04,Office Chair,Furniture,West,1,7800,7800,2340.0
+ORD5197,2023-10-05,Notebook Pack,Stationery,West,1,250,250,137.5
+ORD5503,2024-03-04,Headphones,Electronics,West,2,2500,5000,2250.0
+ORD5068,2023-08-04,Notebook Pack,Stationery,North,5,250,1250,687.5
+ORD5593,2024-04-20,Notebook Pack,Stationery,West,3,250,750,412.5
+ORD5327,2023-12-11,Backpack,Accessories,West,2,1800,3600,1440.0
+ORD5456,2024-02-11,Backpack,Accessories,South,3,1800,5400,2160.0
+ORD5126,2023-09-03,Headphones,Electronics,East,3,2500,7500,3375.0
+ORD5366,2023-12-30,Headphones,Electronics,West,4,2500,10000,4500.0
+ORD5590,2024-04-17,Notebook Pack,Stationery,South,0,250,500,275.0
+ORD5153,2023-09-14,Headphones,Electronics,South,5,2500,12500,5625.0
+ORD5187,2023-09-29,Office Chair,Furniture,East,1,7800,7800,2340.0
+ORD5140,2023-09-09,Office Chair,Furniture,North,5,7800,39000,11700.0
+ORD5179,2023-09-25,Backpack,Accessories,North,3,1800,5400,2160.0
+ORD5365,2023-12-29,Office Chair,Furniture,West,4,7800,31200,9360.0
+ORD5165,2023-09-19,Headphones,Electronics,East,4,2500,10000,4500.0
+ORD5529,2024-03-18,Office Chair,Furniture,North,5,7800,39000,11700.0
+ORD5714,2024-06-24,Headphones,Electronics,East,3,2500,7500,3375.0
+ORD5282,2023-11-15,Headphones,Electronics,South,5,2500,12500,5625.0
+ORD5159,2023-09-16,Notebook Pack,Stationery,West,1,250,250,137.5
+ORD5107,2023-08-23,Laptop,Electronics,South,2,32000,64000,14080.0
+ORD5288,2023-11-20,Office Chair,Furniture,West,5,7800,39000,11700.0
+ORD5438,2024-02-02,Notebook Pack,Stationery,South,4,250,1000,550.0
+ORD5706,2024-06-20,Office Chair,Furniture,East,3,7800,23400,7020.0
+ORD5194,2023-10-02,Headphones,Electronics,North,3,2500,7500,3375.0
+ORD5485,2024-02-26,Headphones,Electronics,North,4,2500,10000,4500.0
+ORD5659,2024-05-30,laptop,Electronics,East,4,32000,128000,28160.0
+ORD5396,2024-01-13,Office Chair,Furniture,North,1,7800,7800,2340.0
+ORD5499,2024-03-03,Desk Lamp,Furniture,North,1,900,900,450.0
+ORD5224,2023-10-18,Headphones,Electronics,East,5,2500,12500,5625.0
+ORD5587,2024-04-15,Backpack,Accessories,,4,1800,7200,2880.0
+ORD5051,2023-07-27,Notebook Pack,Stationery,West,1,250,250,137.5
+ORD5687,2024-06-11,Laptop,Electronics,South,3,32000,96000,21120.0
+ORD5242,2023-10-27,Laptop,Electronics,East,4,32000,128000,28160.0
+ORD5075,2023-08-09,Office Chair,Furniture,South,1,7800,7800,2340.0
+ORD5219,2023-10-16,Desk Lamp,Furniture,North,5,900,4500,2250.0
+ORD5222,2023-10-17,Notebook Pack,Stationery,West,4,250,1000,550.0
+ORD5348,2023-12-22,Headphones,Electronics,West,3,2500,7500,3375.0
+ORD5602,2024-04-25,Notebook Pack,Stationery,North,3,250,750,412.5
+ORD5509,2024-03-09,Headphones,Electronics,East,1,2500,2500,1125.0
+ORD5004,2023-07-03,Notebook Pack,Stationery,West,1,250,250,137.5
+ORD5406,2024-01-17,Desk Lamp,Furniture,West,5,900,4500,2250.0
+ORD5622,2024-05-08,Headphones,Electronics,South,1,2500,2500,1125.0
+ORD5248,2023-10-30,Office Chair,Furniture,North,3,7800,23400,7020.0
+ORD5506,2024-03-06,Office Chair,Furniture,West,1,7800,7800,2340.0
+ORD5468,2024-02-16,Office Chair,Furniture,South,2,7800,15600,4680.0
+ORD5470,2024-02-17,Laptop,Electronics,West,1,32000,32000,7040.0
+ORD5056,2023-07-30,Backpack,Accessories,South,1,1800,1800,720.0
+ORD5330,2023-12-13,Office Chair,Furniture,West,4,7800,31200,9360.0
+ORD5409,2024-01-18,Office Chair,Furniture,South,3,7800,23400,7020.0
+ORD5034,2023-07-18,Office Chair,Furniture,South,4,7800,31200,9360.0
+ORD5461,2024-02-13,Backpack,Accessories,West,1,1800,1800,720.0
+ORD5170,2023-09-21,Backpack,Accessories,West,4,1800,7200,2880.0
+ORD5645,2024-05-23,Backpack,Accessories,North,5,1800,9000,3600.0
+ORD5186,2023-09-28,Office Chair,Furniture,South,5,7800,39000,11700.0
+ORD5723,2024-06-30,Laptop ,Electronics,South,5,32000,160000,35200.0
+ORD5085,2023-08-13,Backpack,Accessories,South,4,1800,7200,2880.0
+ORD5589,2024-04-16,Laptop,Electronics,South,5,32000,160000,35200.0
+ORD5425,2024-01-26,Notebook Pack,Stationery,North,5,250,1250,687.5
+ORD5581,2024-04-12,Headphones,Electronics,East,5,2500,12500,5625.0
+ORD5115,2023-08-28,Headphones,Electronics,North,4,2500,10000,4500.0
+ORD5717,2024-06-26,Backpack,Accessories,East,-1,1800,9000,3600.0
+ORD5189,2023-09-30,Headphones,Electronics,East,3,2500,7500,3375.0
+ORD5116,2023-08-29,Notebook Pack,Stationery,South,3,250,750,412.5
+ORD5582,2024-04-13,Headphones,Electronics,South,4,2500,10000,4500.0
+ORD5514,2024-03-11,Desk Lamp,Furniture,North,1,900,900,450.0
+ORD5057,2023-07-31,Laptop,Electronics,East,4,32000,128000,28160.0
+ORD5341,2023-12-18,Office Chair,Furniture,South,4,7800,31200,9360.0
+ORD5336,2023-12-16,Desk Lamp,Furniture,,4,900,3600,1800.0
+ORD5443,2024-02-05,Headphones,Electronics,North,-1,2500,7500,3375.0
+ORD5719,2024-06-28,Backpack,Accessories,South,4,1800,7200,2880.0
+ORD5495,2024-03-02,laptop,Electronics,North,2,32000,64000,14080.0
+ORD5462,2024-02-14,Headphones,,South,2,2500,5000,2250.0
+ORD5390,2024-01-10,Headphones,Electronics,East,2,2500,5000,2250.0
+ORD5125,2023-09-03,Notebook Pack,Stationery,South,5,250,1250,687.5
+ORD5500,2024-03-03,Backpack,Accessories,South,5,1800,9000,3600.0
+ORD5256,2023-11-03,Backpack,Accessories,North,12kg,1800,,2880.0
+ORD5106,2023-08-22,Laptop,Electronics,North,1,32000,32000,7040.0
+ORD5707,2024-06-21,Notebook Pack,Stationery,North,2,250,500,275.0
+ORD5306,2023-11-30,Headphones,Electronics,North,1,2500,2500,1125.0
+ORD5540,2024-03-24,Headphones,Electronics,East,1,2500,2500,1125.0
+ORD5551,2024-03-29,Desk Lamp,Furniture,East,2,900,1800,900.0
+ORD5679,2024-06-08,Office Chair,Furniture,West,4,7800,31200,9360.0
+ORD5326,2023-12-11,Notebook Pack,Stationery,East,1,250,250,137.5
+ORD5316,2023-12-04,Laptop,,North,5,32000,160000,35200.0
+ORD5669,2024-06-03,Laptop,Electronics,West,2,32000,64000,14080.0
+ORD5047,2023-07-25,Laptop,Electronics,South,1,32000,32000,7040.0
+ORD5157,2023-09-16,Office Chair,Furniture,East,2,7800,15600,4680.0
+ORD5533,2024-03-21,Backpack,Accessories,South,5,1800,9000,3600.0
+ORD5343,2023-12-19,Backpack,Accessories,West,5,1800,9000,3600.0
+ORD5234,2023-10-24,Desk Lamp,Furniture,South,5,900,4500,2250.0
+ORD5580,2024-04-12,Laptop,Electronics,East,3,32000,96000,21120.0
+ORD5634,2024-05-16,Headphones,Electronics,West,5,2500,12500,5625.0
+ORD5218,2023-10-15,laptop,Electronics,South,4,32000,128000,28160.0
+ORD5708,2024-06-21,Office Chair,Furniture,South,5,7800,39000,11700.0
+ORD5639,2024-05-19,Laptop,Electronics,South,1,32000,32000,7040.0
+ORD5195,2023-10-03,Laptop,Electronics,South,2,32000,64000,14080.0
+ORD5090,2023-08-16,Headphones,Electronics,North,1,2500,2500,1125.0
+ORD5162,2023-09-18,Headphones,Electronics,,3,2500,7500,3375.0
+ORD5246,2023-10-29,Desk Lamp,Furniture,East,5,900,4500,2250.0
+ORD5325,2023-12-10,Notebook Pack,Stationery,South,3,250,750,412.5
+ORD5054,2023-07-28,Office Chair,Furniture,North,4,7800,31200,9360.0
+ORD5486,2024-02-26,Laptop ,Electronics,West,3,32000,96000,21120.0
+ORD5597,2024-04-22,Notebook Pack,Stationery,East,3,250,750,412.5
+ORD5016,2023-07-10,Office Chair,Furniture,South,3,7800,23400,7020.0
+ORD5368,2023-12-30,Notebook Pack,Stationery,South,1,250,250,137.5
+ORD5156,2023-09-15,Office Chair,Furniture,West,1,7800,7800,2340.0
+ORD5392,2024-01-11,Headphones,Electronics,West,2,2500,5000,2250.0
+ORD5043,2023-07-22,Backpack,Accessories,West,3,1800,5400,2160.0
+ORD5480,2024-02-24,Desk Lamp,Furniture,North,4,900,3600,1800.0
+ORD5610,2024-04-29,Laptop,Electronics,West,1,32000,32000,7040.0
+ORD5527,2024-03-17,Backpack,Accessories,South,2,1800,3600,1440.0
+ORD5484,2024-02-26,Desk Lamp,Furniture,North,4,900,3600,1800.0
+ORD5297,2023-11-24,Office Chair,Furniture,South,4,7800,31200,9360.0
+ORD5305,2023-11-30,Office Chair,Furniture,West,4,7800,31200,9360.0
+ORD5623,2024-05-09,Office Chair,Furniture,East,4,7800,31200,9360.0
+ORD5145,2023-09-11,Headphones,Electronics,West,2,2500,5000,2250.0
+ORD5680,2024-06-08,Headphones,Electronics,North,3,2500,7500,3375.0
+ORD5198,2023-10-05,Backpack,Accessories,West,2,1800,3600,1440.0
+ORD5598,2024-04-22,Laptop ,Electronics,East,4,32000,128000,28160.0
+ORD5434,2024-02-01,Desk Lamp,Furniture,North,3,900,2700,1350.0
+ORD5289,2023-11-21,Office Chair,Furniture,South,5,7800,39000,11700.0
+ORD5481,2024-02-24,Notebook Pack,Stationery,West,3,250,750,412.5
+ORD5478,2024-02-22,Laptop,Electronics,East,5,32000,160000,35200.0
+ORD5591,2024-04-18,laptop,Electronics,North,2,32000,64000,14080.0
+ORD5466,2024-02-15,Notebook Pack,Stationery,,2,250,500,275.0
+ORD5098,2023-08-19,Office Chair,Furniture,North,4,7800,31200,9360.0
+ORD5483,2024-02-25,Office Chair,Furniture,East,5,7800,39000,11700.0
+ORD5338,2023-12-17,Headphones,Electronics,West,5,2500,12500,5625.0
+ORD5576,2024-04-10,Notebook Pack,Stationery,West,5,250,1250,687.5
+ORD5303,2023-11-28,Headphones,Electronics,South,2,2500,5000,2250.0
+ORD5357,2023-12-26,Office Chair,Furniture,South,1,7800,7800,2340.0
+ORD5666,2024-06-02,Desk Lamp,Furniture,North,2,900,1800,900.0
+ORD5611,2024-04-30,Backpack,Accessories,South,3,1800,5400,2160.0
+ORD5277,2023-11-14,Desk Lamp,,South,2,900,1800,900.0
+ORD5460,2024-02-13,Desk Lamp,Furniture,East,4,900,3600,1800.0
+ORD5321,2023-12-08,laptop,Electronics,,3,32000,96000,21120.0
+ORD5139,2023-09-08,Desk Lamp,Furniture,North,3,900,2700,1350.0
+ORD5323,2023-12-10,Desk Lamp,Furniture,South,1,900,900,450.0
+ORD5127,2023-09-03,Office Chair,Furniture,South,4,7800,31200,9360.0
+ORD5619,2024-05-05,Notebook Pack,Stationery,South,4,250,1000,550.0
+ORD5513,2024-03-11,Laptop,Electronics,East,3,32000,96000,21120.0
+ORD5432,2024-01-31,Headphones,Electronics,North,5,2500,12500,5625.0
+ORD5656,2024-05-28,Backpack,Accessories,South,4,1800,7200,2880.0
+ORD5422,2024-01-25,Notebook Pack,Stationery,South,3,250,750,412.5
+ORD5504,2024-03-05,Backpack,Accessories,East,1,1800,1800,720.0
+ORD5361,2023-12-27,Backpack,Accessories,North,3,1800,5400,2160.0
+ORD5201,2023-10-08,Laptop ,Electronics,North,3,32000,96000,21120.0
+ORD5464,2024-02-15,Notebook Pack,Stationery,South,2,250,500,275.0
+ORD5188,2023-09-30,Laptop,Electronics,North,1,32000,48000,7040.0
+ORD5592,2024-04-18,Backpack,Accessories,East,1,1800,1800,720.0
+ORD5646,2024-05-24,Notebook Pack,Stationery,East,3,250,750,412.5
+ORD5608,2024-04-28,Notebook Pack,Stationery,West,4,250,1000,550.0
+ORD5128,2023-09-04,Notebook Pack,Stationery,South,1,250,375,137.5
+ORD5661,2024-05-31,Laptop,Electronics,South,4,32000,128000,28160.0
+ORD5122,2023-09-02,Headphones,Electronics,East,2,2500,5000,2250.0
+ORD5009,2023-07-06,Backpack,Accessories,West,5,1800,9000,3600.0
+ORD5524,2024-03-16,Headphones,Electronics,,5,2500,12500,5625.0
+ORD5164,2023-09-19,Headphones,Electronics,East,4,2500,10000,4500.0
+ORD5292,2023-11-22,Notebook Pack,Stationery,West,5,250,1250,687.5
+ORD5693,2024-06-14,Laptop,Electronics,East,5,32000,160000,35200.0
+ORD5607,2024-04-27,Backpack,Accessories,West,5,1800,9000,3600.0
+ORD5101,31/02/2024,Notebook Pack,Stationery,West,5,250,1250,687.5
+ORD5635,2024-05-17,Office Chair,Furniture,South,1,7800,7800,2340.0
+ORD5351,2023-12-23,Laptop,Electronics,West,1,32000,32000,7040.0
+ORD5373,2024-01-02,Notebook Pack,Stationery,South,3,250,750,412.5
+ORD5059,2023-07-31,Office Chair,Furniture,,5,7800,39000,11700.0
+ORD5048,2023-07-25,Backpack,Accessories,East,5,1800,9000,3600.0
+ORD5658,2024-05-29,Notebook Pack,Stationery,West,2,250,500,275.0
+ORD5689,2024-06-12,Laptop,Electronics,North,5,32000,160000,35200.0
+ORD5109,2023-08-24,Backpack,Accessories,North,3,1800,5400,2160.0
+ORD5640,2024-05-20,Backpack,Accessories,East,5,1800,9000,3600.0
+ORD5641,2024-05-21,Office Chair,Furniture,East,2,7800,15600,4680.0
+ORD5133,2023-09-06,Backpack,Accessories,North,1,1800,1800,720.0
+ORD5239,2023-10-26,Office Chair,,East,3,7800,23400,7020.0
+ORD5683,2024-06-09,Headphones,Electronics,West,2,2500,5000,2250.0
+ORD5076,2023-08-09,Laptop,Electronics,North,abc,32000,,35200.0
+ORD5223,2023-10-18,Notebook Pack,Stationery,East,5,250,1250,687.5
+ORD5381,2024-01-06,Notebook Pack,Stationery,West,5,250,1250,687.5
+ORD5150,2023-09-13,laptop,Electronics,North,3,32000,96000,21120.0
+ORD5601,2024-04-24,Notebook Pack,Stationery,South,5,250,1250,687.5
+ORD5318,2023-12-05,Backpack,Accessories,North,5,1800,13500,3600.0
+ORD5654,2024-05-28,Backpack,Accessories,South,2,1800,3600,1440.0
+ORD5557,2024-04-01,Office Chair,Furniture,South,4,7800,31200,9360.0
+ORD5006,2023-07-04,Office Chair,,East,2,7800,15600,4680.0
+ORD5447,2024-02-07,Office Chair,Furniture,North,5,7800,39000,11700.0
+ORD5311,2023-12-02,Office Chair,Furniture,North,4,7800,31200,9360.0
+ORD5018,2023-07-11,Laptop,Electronics,North,1,32000,32000,7040.0
+ORD5191,2023-10-01,Backpack,Accessories,South,1,1800,1800,720.0
+ORD5452,2024-02-09,Laptop,Electronics,West,5,32000,160000,35200.0
+ORD5458,2024-02-12,Backpack,,North,4,1800,7200,2880.0
+ORD5280,2023-11-15,Headphones,Electronics,West,5,2500,18750,5625.0
+ORD5328,2023-12-11,Desk Lamp,Furniture,South,4,900,3600,1800.0
+ORD5000,2023-07-01,Desk Lamp,Furniture,West,4,900,,1800.0
+ORD5060,2023-08-01,Laptop,Electronics,South,3,32000,96000,21120.0
+ORD5690,2024-06-13,Headphones,Electronics,North,3,2500,7500,3375.0
+ORD5627,2024-05-11,Desk Lamp,Furniture,South,1,900,900,450.0
+ORD5545,2024-03-26,Notebook Pack,Stationery,North,3,250,750,412.5
+ORD5097,2023-08-19,Office Chair,Furniture,East,2,7800,15600,4680.0
+ORD5525,2024-03-17,Backpack,Accessories,West,2,1800,3600,1440.0
+ORD5469,2024-02-16,laptop,Electronics,,3,32000,96000,21120.0
+ORD5394,2024-01-12,Notebook Pack,Stationery,West,5,250,1250,687.5
+ORD5339,2023-12-17,Desk Lamp,Furniture,South,4,900,3600,1800.0
+ORD5522,2024-03-15,Notebook Pack,Stationery,South,2,250,500,275.0
+ORD5312,2023-12-02,Office Chair,Furniture,South,2,7800,15600,4680.0
+ORD5269,2023-11-11,Laptop,Electronics,South,4,32000,128000,28160.0
+ORD5096,2023-08-18,Headphones,Electronics,West,-2,2500,2500,1125.0
+ORD5567,2024-04-07,laptop,Electronics,South,5,32000,160000,35200.0
+ORD5532,2024-03-20,Backpack,Accessories,West,2,1800,3600,1440.0
+ORD5055,2023-07-29,Notebook Pack,Stationery,West,2,250,500,275.0
+ORD5350,2023-12-23,Headphones,Electronics,South,3,2500,7500,3375.0
+ORD5697,2024-06-16,Notebook Pack,Stationery,West,n/a,250,500,275.0
+ORD5510,2024-03-10,Office Chair,Furniture,East,2,7800,15600,4680.0
+ORD5259,2023-11-05,Notebook Pack,Stationery,East,2,250,500,275.0
+ORD5039,2023-07-21,Backpack,Accessories,North,2,1800,3600,1440.0
+ORD5010,2023-07-07,Desk Lamp,Furniture,,2,900,1800,900.0
+ORD5482,2024-02-25,Backpack,Accessories,East,2,1800,3600,1440.0
+ORD5304,2023-11-29,Desk Lamp,Furniture,West,3,900,2700,1350.0
+ORD5215,2023-10-14,Backpack,Accessories,North,5,1800,9000,3600.0
+ORD5313,not a date,Backpack,Accessories,North,3,1800,5400,2160.0
+ORD5298,2023-11-25,Headphones,Electronics,West,4,2500,15000,4500.0
+ORD5371,2024-01-01,Headphones,Electronics,East,5,2500,12500,5625.0
+ORD5026,2023-07-15,laptop,Electronics,East,2,32000,64000,14080.0
+ORD5555,2024-04-01,Headphones,Electronics,West,3,2500,7500,3375.0
+ORD5184,2023-09-28,laptop,Electronics,South,1,32000,32000,7040.0
+ORD5237,2023-10-25,Headphones,Electronics,North,3,2500,7500,3375.0
+ORD5376,2024-01-03,Headphones,Electronics,South,4,2500,10000,4500.0
+ORD5088,2023-08-14,Desk Lamp,Furniture,West,5,900,4500,2250.0
+ORD5011,2023-07-07,Office Chair,Furniture,West,2,7800,15600,4680.0
+ORD5523,2024-03-15,Desk Lamp,Furniture,East,1,900,900,450.0
+ORD5702,2024-06-18,Laptop,Electronics,South,-2,32000,32000,7040.0
+ORD5385,2024-01-09,Notebook Pack,Stationery,West,3,250,750,412.5
+ORD5268,2023-11-10,Office Chair,,East,4,7800,31200,9360.0
+ORD5038,2023-07-20,Notebook Pack,Stationery,South,1,250,250,137.5
+ORD5152,2023-09-14,Notebook Pack,Stationery,East,5,250,1250,687.5
+ORD5079,2023-08-11,Backpack,Accessories,,4,1800,7200,2880.0
+ORD5429,2024-01-29,Office Chair,Furniture,East,3,7800,23400,7020.0
+ORD5241,2023-10-27,Desk Lamp,Furniture,North,4,900,3600,1800.0
+ORD5249,2023-10-30,Backpack,Accessories,North,4,1800,7200,2880.0
+ORD5664,2024-06-01,Desk Lamp,Furniture,South,-1,900,900,450.0
+ORD5672,2024-06-04,Laptop ,Electronics,West,5,32000,160000,35200.0
+ORD5345,2023-12-20,Office Chair,Furniture,,1,7800,7800,2340.0
+ORD5526,2024-03-17,Backpack,Accessories,South,5,1800,9000,3600.0
+ORD5174,2023-09-23,Notebook Pack,Stationery,East,2,250,500,275.0
+ORD5652,2024-05-27,Headphones,Electronics,South,4,2500,10000,4500.0
+ORD5552,2024-03-30,Notebook Pack,Stationery,East,3,250,750,412.5
+ORD5024,2023-07-14,Backpack,Accessories,East,5,1800,9000,3600.0
+ORD5161,2023-09-17,Office Chair,Furniture,East,2,7800,15600,4680.0
+ORD5093,2023-08-17,laptop,Electronics,East,4,32000,128000,28160.0
+ORD5182,2023-09-26,Office Chair,Furniture,West,2,7800,15600,4680.0
+ORD5591,2024-04-18,laptop,Electronics,North,2,32000,64000,14080.0
+ORD5119,2023-08-31,Laptop ,Electronics,South,3,32000,96000,21120.0
+ORD5477,2024-02-21,Desk Lamp,Furniture,North,4,900,3600,1800.0
+ORD5262,2023-11-07,Headphones,Electronics,West,4,2500,10000,4500.0
+ORD5266,2023-11-10,Office Chair,Furniture,West,2,7800,15600,4680.0
+ORD5058,2023-07-31,Office Chair,Furniture,East,1,7800,7800,2340.0
+ORD5315,2023-12-03,Office Chair,Furniture,East,2,7800,15600,4680.0
+ORD5168,2023-09-20,Office Chair,Furniture,North,4,7800,46800,9360.0
+ORD5081,2023-08-11,Office Chair,,West,5,7800,39000,11700.0
+ORD5501,2024-03-04,Headphones,Electronics,East,3,2500,7500,3375.0
+ORD5655,2024-05-28,Laptop,Electronics,South,1,32000,32000,7040.0
+ORD5226,2023-10-19,Headphones,Electronics,North,2,2500,5000,2250.0
+ORD5662,2024-06-01,Office Chair,Furniture,West,4,7800,31200,9360.0
+ORD5334,2023-12-16,Notebook Pack,Stationery,West,4,250,1000,550.0
+ORD5586,2024-04-15,Notebook Pack,Stationery,South,3,250,750,412.5
+ORD5221,2023-10-17,Backpack,Accessories,North,5,1800,9000,3600.0
+ORD5521,2024-03-15,Notebook Pack,Stationery,West,5,250,1250,687.5
+ORD5651,2024-05-26,Backpack,Accessories,East,1,1800,1800,720.0
+ORD5556,2024-04-01,Headphones,Electronics,West,5,2500,12500,5625.0
+ORD5352,2023-12-24,Headphones,Electronics,North,1,2500,2500,1125.0
+ORD5272,2023-11-12,Desk Lamp,Furniture,East,4,900,3600,1800.0
+ORD5563,2024-04-05,Office Chair,Furniture,West,2,7800,15600,4680.0
+ORD5213,2023-10-13,Desk Lamp,Furniture,West,5,900,4500,2250.0
+ORD5575,2024-04-10,Office Chair,Furniture,North,1,7800,7800,2340.0
+ORD5083,2023-08-12,Laptop,Electronics,North,1,32000,32000,7040.0
+ORD5092,2023-08-16,Backpack,Accessories,West,5,1800,9000,3600.0
+ORD5301,2023-11-27,Headphones,Electronics,West,1,2500,2500,1125.0
+ORD5019,2023-07-11,Backpack,Accessories,West,4,1800,7200,2880.0
+ORD5046,2023-07-24,Notebook Pack,Stationery,North,5,250,1250,687.5
+ORD5185,2023-09-28,Notebook Pack,Stationery,West,5,250,1250,687.5
+ORD5227,2023-10-19,Laptop,,,4,32000,128000,28160.0
+ORD5209,2023-10-12,Desk Lamp,Furniture,South,5,900,4500,2250.0
+ORD5333,2023-12-15,Headphones,Electronics,North,2,2500,5000,2250.0
+ORD5549,2024-03-28,Laptop ,Electronics,South,2,32000,64000,14080.0
+ORD5015,2023-07-10,Backpack,Accessories,East,5,1800,13500,3600.0
+ORD5231,2023-10-22,Desk Lamp,Furniture,North,2,900,1800,900.0
+ORD5399,2024-01-14,Desk Lamp,Furniture,East,3,900,2700,1350.0
+ORD5508,2024-03-08,Notebook Pack,Stationery,North,4,250,1000,550.0
+ORD5428,2024-01-28,Office Chair,Furniture,East,5,7800,39000,11700.0
+ORD5314,2023-12-03,Laptop,Electronics,South,1,32000,32000,7040.0
+ORD5722,2024-06-30,Headphones,Electronics,West,5,2500,12500,5625.0
+ORD5238,2023-10-26,Headphones,Electronics,East,5,2500,12500,5625.0
+ORD5137,2023-09-08,Office Chair,Furniture,South,1,7800,7800,2340.0
+ORD5025,2023-07-14,Desk Lamp,Furniture,East,1,900,900,450.0
+ORD5573,2024-04-09,Headphones,Electronics,East,1,2500,3750,1125.0
+ORD5709,2024-06-22,Headphones,Electronics,North,5,2500,12500,5625.0
+ORD5340,2023-12-18,Desk Lamp,Furniture,North,2,900,1800,900.0
+ORD5061,2023-08-01,Notebook Pack,Stationery,South,5,250,1250,687.5
+ORD5307,2023-11-30,Laptop,Electronics,West,2,32000,64000,14080.0
+ORD5158,2023-09-16,Office Chair,Furniture,East,1,7800,7800,2340.0
+ORD5471,2024-02-18,Laptop,Electronics,South,3,32000,96000,21120.0
+ORD5017,2023-07-10,Office Chair,Furniture,North,2,7800,15600,4680.0
+ORD5067,2023-08-04,Backpack,Accessories,West,3,1800,5400,2160.0
+ORD5565,2024-04-06,Headphones,Electronics,East,3,2500,7500,3375.0
+ORD5544,2024-03-25,Desk Lamp,Furniture,North,1,900,900,450.0
+ORD5112,2023-08-27,Office Chair,Furniture,East,2,7800,15600,4680.0
+ORD5609,2024-04-29,Desk Lamp,Furniture,North,5,900,4500,2250.0
+ORD5516,2024-03-12,Notebook Pack,Stationery,East,5,250,1250,687.5
+ORD5700,2024-06-18,Notebook Pack,Stationery,South,5,250,1250,687.5
+ORD5102,2023-08-20,Notebook Pack,Stationery,North,5,250,1250,687.5
+ORD5415,2024-01-20,Headphones,Electronics,North,4,2500,10000,4500.0
+ORD5487,2024-02-27,Headphones,Electronics,South,4,2500,15000,4500.0
+ORD5473,2024-02-18,Desk Lamp,Furniture,East,2,900,1800,900.0
+ORD5538,2024-03-23,Desk Lamp,Furniture,South,4,900,3600,1800.0
+ORD5618,2024-05-05,laptop,Electronics,West,3,32000,96000,21120.0
+ORD5291,2023-11-21,Headphones,Electronics,South,3,2500,7500,3375.0
+ORD5263,2023-11-07,Office Chair,Furniture,South,3,7800,23400,7020.0
+ORD5251,2023-10-31,Laptop,Electronics,West,3,32000,96000,21120.0
+ORD5588,2024-04-15,Notebook Pack,Stationery,West,1,250,250,137.5
+ORD5574,2024-04-10,Headphones,Electronics,North,3,2500,7500,3375.0
+ORD5001,2023-07-01,Desk Lamp,Furniture,West,4,900,3600,1800.0
+ORD5375,2024-01-03,Office Chair,Furniture,South,3,7800,23400,7020.0
+ORD5685,2024-06-11,Headphones,Electronics,South,1,2500,2500,1125.0
+ORD5559,2024-04-03,Notebook Pack,Stationery,East,4,250,1000,550.0
+ORD5367,2023-12-30,Backpack,Accessories,North,4,1800,7200,2880.0
+ORD5402,2024-01-15,Desk Lamp,Furniture,West,1,900,900,450.0
+ORD5002,2023-07-01,Headphones,Electronics,South,1,2500,2500,1125.0
+ORD5095,2023-08-18,Office Chair,Furniture,South,4,7800,31200,9360.0
+ORD5535,2024-03-22,Laptop,Electronics,West,2,32000,64000,14080.0
+ORD5496,2024-03-02,Notebook Pack,Stationery,North,3,250,750,412.5
+ORD5605,2024-04-26,Backpack,Accessories,South,4,1800,7200,2880.0
+ORD5650,2024-05-26,Backpack,Accessories,South,2,1800,3600,1440.0
+ORD5284,2023-11-16,Laptop,Electronics,West,2,32000,64000,14080.0
+ORD5211,2023-10-13,Office Chair,Furniture,South,1,7800,7800,2340.0
+ORD5410,2024-01-19,Office Chair,Furniture,East,4,7800,31200,9360.0
+ORD5173,2023-09-22,Headphones,Electronics,West,5,2500,12500,5625.0
+ORD5287,2023-11-19,Notebook Pack,Stationery,West,3,250,750,412.5
+ORD5562,2024-04-04,Headphones,Electronics,East,5,2500,12500,5625.0
+ORD5142,2023-09-10,Desk Lamp,Furniture,South,2,900,1800,900.0
+ORD5412,2024-01-19,Desk Lamp,Furniture,North,1,900,900,450.0
+ORD5192,2023-10-01,Backpack,Accessories,North,4,1800,7200,2880.0
+ORD9999,2024-05-14,laptop,Electronics,North,40,32000,1280000,281600.0
+ORD5401,2024-01-15,Notebook Pack,Stationery,West,4,250,1000,550.0
+ORD5229,2023-10-21,Backpack,Accessories,West,abc,1800,3600,1440.0
+ORD5217,2023-10-15,Desk Lamp,Furniture,West,5,900,4500,2250.0
+ORD5154,2023-09-15,Notebook Pack,Stationery,East,3,250,750,412.5
+ORD5430,2024-01-30,Headphones,Electronics,South,3,2500,7500,3375.0
+ORD5403,2024-01-16,Desk Lamp,Furniture,North,3,900,2700,1350.0
+ORD5181,2023-09-26,Notebook Pack,Stationery,West,2,250,500,275.0
+ORD5335,2023-12-16,Backpack,Accessories,South,5,1800,9000,3600.0
+ORD5616,2024-05-04,Office Chair,Furniture,West,1,7800,7800,2340.0
+ORD5074,2023-08-08,Backpack,Accessories,East,5,1800,9000,3600.0
+ORD5414,2024-01-20,Desk Lamp,Furniture,South,1,900,900,450.0
+ORD5435,2024-02-01,Office Chair,Furniture,East,3,7800,23400,7020.0
+ORD5352,2023-12-24,Headphones,Electronics,North,1,2500,2500,1125.0
+ORD5233,2023-10-24,Notebook Pack,Stationery,South,1,250,250,137.5
+ORD5020,2023-07-11,Headphones,Electronics,South,4,2500,10000,4500.0
+ORD5628,2024-05-11,Laptop,Electronics,West,4,32000,128000,28160.0
+ORD5648,2024-05-24,laptop,Electronics,East,5,32000,160000,35200.0
+ORD5030,2023-07-16,Desk Lamp,Furniture,East,2,900,1800,900.0
+ORD5290,2023-11-21,Desk Lamp,Furniture,South,3,900,2700,1350.0
+ORD5252,2023-10-31,laptop,Electronics,East,4,32000,128000,28160.0
+ORD5069,2023-08-05,Desk Lamp,Furniture,West,-1,900,2700,1350.0
+ORD5087,2023-08-14,Headphones,Electronics,North,4,2500,10000,4500.0
+ORD5114,2023-08-28,Notebook Pack,Stationery,East,3,250,750,412.5
+ORD5548,2024-03-28,Office Chair,Furniture,South,3,7800,23400,7020.0
+ORD5091,2023-08-16,Office Chair,Furniture,South,2,7800,15600,4680.0
+ORD5465,2024-02-15,Backpack,Accessories,South,4,1800,7200,2880.0
+ORD5167,2023-09-20,Headphones,Electronics,West,1,2500,2500,1125.0
+ORD5407,2024-01-17,Desk Lamp,Furniture,West,1,900,900,450.0
+ORD5320,2023-12-07,Backpack,Accessories,West,3,1800,5400,2160.0
+ORD5675,2024-06-06,Backpack,Accessories,West,4,1800,7200,2880.0
+ORD5585,2024-04-14,Notebook Pack,Stationery,South,3,250,750,412.5
+ORD5077,2023-08-09,Office Chair,Furniture,West,2,7800,15600,4680.0
+ORD5566,2024-04-06,Laptop,Electronics,East,1,32000,32000,7040.0
+ORD5531,2024-03-20,Backpack,Accessories,West,5,1800,9000,3600.0
+ORD5257,2023-11-03,Desk Lamp,Furniture,West,3,900,2700,1350.0
+ORD5255,2023-11-03,Office Chair,Furniture,West,5,7800,39000,11700.0
+ORD5497,2024-03-02,Laptop,,North,4,32000,128000,28160.0
+ORD5130,2023-09-05,Notebook Pack,Stationery,West,4,250,1000,550.0
+ORD5100,2023-08-20,Office Chair,Furniture,West,1,7800,7800,2340.0
+ORD5171,2023-09-21,Laptop,Electronics,East,4,32000,128000,28160.0
+ORD5686,2024-06-11,Laptop,Electronics,West,4,32000,128000,28160.0
+ORD5643,2024-05-22,Backpack,Accessories,South,3,1800,5400,2160.0
+ORD5453,2024-02-09,Laptop,Electronics,West,2,32000,64000,14080.0
+ORD5564,2024-04-05,Office Chair,Furniture,North,5,7800,39000,11700.0
+ORD5200,2023-10-07,Office Chair,Furniture,North,4,7800,31200,9360.0
+ORD5202,2023-10-08,Backpack,Accessories,West,3,1800,5400,2160.0
+ORD5455,2024-02-10,Office Chair,Furniture,West,3,7800,23400,7020.0
+ORD5136,2023-09-07,Desk Lamp,Furniture,West,4,900,3600,1800.0
+ORD5520,2024-03-14,Laptop,Electronics,South,1,32000,32000,7040.0
+ORD5569,2024-04-08,Headphones,Electronics,,5,2500,12500,5625.0
+ORD5378,2024-01-04,Desk Lamp,,North,2,900,1800,900.0
+ORD5270,2023-11-11,Backpack,,South,5,1800,9000,3600.0
+ORD5606,2024-04-26,Headphones,Electronics,West,3,2500,7500,3375.0
+ORD5063,2023-08-02,Notebook Pack,Stationery,West,5,250,1250,687.5
+ORD5393,2024-01-11,Office Chair,Furniture,West,3,7800,23400,7020.0
+ORD5070,2023-08-05,Backpack,Accessories,North,3,1800,5400,2160.0
+ORD5534,2024-03-22,laptop,Electronics,North,1,32000,32000,7040.0
+ORD5271,2023-11-11,Desk Lamp,Furniture,East,3,900,2700,1350.0
+ORD5543,2024-03-25,Backpack,Accessories,West,4,1800,7200,2880.0
+ORD5160,2023-09-17,Notebook Pack,Stationery,,5,250,1250,687.5
+ORD5642,2024-05-22,Office Chair,Furniture,North,3,7800,23400,7020.0
+ORD5169,2023-09-21,Office Chair,Furniture,East,5,7800,39000,11700.0
+ORD5036,2023-07-19,Laptop,Electronics,South,3,32000,96000,21120.0
+ORD5243,2023-10-28,Laptop,Electronics,West,4,32000,128000,28160.0
+ORD5082,2023-08-12,Office Chair,Furniture,West,4,7800,31200,9360.0
+ORD5260,2023-11-06,Desk Lamp,Furniture,South,3,900,2700,1350.0
+ORD5372,2024-01-02,Headphones,Electronics,West,2,2500,5000,2250.0
+ORD5022,2023-07-12,Desk Lamp,Furniture,East,1,900,900,450.0
+ORD5337,2023-12-17,Notebook Pack,Stationery,East,2,250,500,275.0
+ORD5308,2023-12-01,Office Chair,Furniture,West,3,7800,23400,7020.0
+ORD5712,2024-06-24,Laptop,Electronics,West,2,32000,64000,14080.0
+ORD5507,2024-03-07,Backpack,Accessories,North,1,1800,1800,720.0
+ORD5220,2023-10-16,Desk Lamp,Furniture,West,2,900,1800,900.0
+ORD5013,2023-07-08,Laptop,Electronics,North,3,32000,96000,21120.0
+ORD5705,2024-06-20,Office Chair,Furniture,East,4,7800,31200,9360.0
+ORD5584,2024-04-14,Backpack,Accessories,South,2,1800,3600,1440.0
+ORD5511,2024-03-10,Headphones,Electronics,North,1,2500,2500,1125.0
+ORD5177,2023-09-24,Laptop,Electronics,West,2,32000,64000,14080.0
+ORD5276,2023-11-13,Headphones,Electronics,East,3,2500,7500,3375.0
+ORD5547,2024-03-27,Headphones,Electronics,South,3,2500,7500,3375.0
+ORD5476,2024-02-21,Office Chair,Furniture,South,2,7800,23400,4680.0
+ORD5225,2023-10-18,Notebook Pack,Stationery,East,5,250,1250,687.5
+ORD5632,2024-05-14,Notebook Pack,Stationery,North,5,250,1250,687.5
+ORD5216,2023-10-14,Notebook Pack,Stationery,South,3,250,750,412.5
+ORD5029,2023-07-16,Desk Lamp,Furniture,North,1,900,900,450.0
+ORD5180,2023-09-26,Notebook Pack,Stationery,North,2,250,500,275.0
+ORD5459,2024-02-12,Backpack,Accessories,South,5,1800,9000,3600.0
+ORD5660,2024-05-30,Backpack,Accessories,West,3,1800,5400,2160.0
+ORD5638,2024-05-19,Notebook Pack,Stationery,East,2,250,500,275.0
+ORD5230,2023-10-21,Backpack,Accessories,North,3,1800,5400,2160.0
+ORD5474,2024-02-19,Desk Lamp,Furniture,South,2,900,1800,900.0
+ORD5264,2023-11-08,Notebook Pack,Stationery,East,5,250,1250,687.5
+ORD5064,2023-08-02,Laptop ,Electronics,West,3,32000,96000,21120.0
+ORD5678,2024-06-07,Notebook Pack,Stationery,North,4,250,1000,550.0
+ORD5214,2023-10-14,Headphones,Electronics,East,2,2500,5000,2250.0
+ORD5699,2024-06-17,Backpack,Accessories,South,1,1800,1800,720.0
+ORD5677,2024-06-07,Backpack,Accessories,South,1,1800,1800,720.0
+ORD5175,2023-09-23,Headphones,Electronics,North,3,2500,7500,3375.0
+ORD5398,2024-01-13,Desk Lamp,Furniture,West,2,900,1800,900.0
+ORD5172,2023-09-22,Headphones,Electronics,North,4,2500,10000,4500.0
+ORD5332,2023-12-14,Backpack,Accessories,North,1,1800,1800,720.0
+ORD5032,2023-07-18,Office Chair,Furniture,East,2,7800,15600,4680.0
+ORD5031,2023-07-17,Headphones,Electronics,South,1,2500,2500,1125.0
+ORD5235,2023-10-25,Notebook Pack,Stationery,West,4,250,1000,550.0
+ORD5374,2024-01-02,Backpack,Accessories,North,3,1800,5400,2160.0
+ORD5397,2024-01-13,Headphones,Electronics,North,1,2500,2500,1125.0
+ORD5408,2024-01-18,Backpack,Accessories,South,4,1800,7200,2880.0
+ORD5418,??,Notebook Pack,Stationery,,1,250,250,137.5
+ORD5389,2024-01-10,Laptop,Electronics,East,3,32000,96000,21120.0
+ORD5703,2024-06-19,Office Chair,Furniture,East,3,7800,23400,7020.0
+ORD5550,2024-03-28,Headphones,Electronics,South,4,2500,10000,4500.0
+ORD5265,2023-11-09,Office Chair,Furniture,West,1,7800,7800,2340.0
+ORD5014,2023-07-09,Desk Lamp,Furniture,South,5,900,4500,2250.0
+ORD5094,2023-08-17,Backpack,Accessories,North,3,1800,5400,2160.0
+ORD5528,2024-03-18,Office Chair,Furniture,East,1,7800,7800,2340.0
+ORD5391,2024-01-11,Notebook Pack,Stationery,South,1,250,250,137.5
+ORD5078,2023-08-10,Desk Lamp,Furniture,East,5,900,4500,2250.0
+ORD5603,2024-04-25,Notebook Pack,Stationery,East,4,250,1000,550.0
+ORD5387,2024-01-09,Backpack,Accessories,South,3,1800,5400,2160.0
+ORD5183,2023-09-27,Laptop,Electronics,West,4,32000,128000,28160.0
+ORD5449,2024-02-07,Notebook Pack,Stationery,North,2,250,500,275.0
+ORD5380,2024-01-06,Office Chair,Furniture,South,2,7800,15600,4680.0
+ORD5491,2024-02-29,Backpack,Accessories,North,4,1800,7200,2880.0
+ORD5190,2023-09-30,Backpack,Accessories,West,3,1800,5400,2160.0
+ORD5216,2023-10-14,Notebook Pack,Stationery,South,3,250,750,412.5
+ORD5621,2024-05-07,Headphones,Electronics,West,5,2500,12500,5625.0
+ORD5364,2023-12-29,Desk Lamp,Furniture,South,4,900,3600,1800.0
+ORD5135,2023-09-07,Desk Lamp,Furniture,North,2,900,1800,900.0
+ORD5245,2023-10-28,Office Chair,Furniture,East,1,7800,7800,2340.0
+ORD5274,2023-11-12,Office Chair,Furniture,North,1,7800,7800,2340.0
+ORD5147,2023-09-12,Notebook Pack,Stationery,East,4,250,1000,550.0
+ORD5105,2023-08-21,Desk Lamp,Furniture,West,5,900,4500,2250.0
+ORD5294,2023-11-23,Desk Lamp,Furniture,South,5,900,4500,2250.0
+ORD5324,2023-12-10,Desk Lamp,Furniture,South,1,900,900,450.0
+ORD5539,2024-03-24,Backpack,Accessories,West,2,1800,3600,1440.0
+ORD5691,2024-06-13,Notebook Pack,Stationery,East,5,250,1250,687.5
+ORD5676,2024-06-06,Backpack,Accessories,West,5,1800,9000,3600.0
+ORD5110,2023-08-25,Headphones,Electronics,North,3,2500,7500,3375.0
+ORD5005,2023-07-03,laptop,Electronics,West,0,32000,96000,21120.0
+ORD5144,2023-09-10,Headphones,Electronics,East,2,2500,5000,2250.0
+ORD5103,2023-08-21,Backpack,Accessories,West,4,1800,7200,2880.0
+ORD5210,2023-10-12,Backpack,Accessories,North,-2,1800,7200,2880.0
+ORD5446,2024-02-06,Laptop ,Electronics,East,3,32000,96000,21120.0
+ORD5041,2023-07-21,Office Chair,Furniture,North,5,7800,39000,11700.0
+ORD5362,2023-12-28,Headphones,Electronics,West,4,2500,10000,4500.0
+ORD5649,2024-05-25,Laptop ,Electronics,South,1,32000,32000,7040.0
+ORD5377,2024-01-03,Desk Lamp,Furniture,West,1,900,900,450.0
+ORD5254,2023-11-02,Backpack,Accessories,North,3,1800,5400,2160.0
+ORD5146,2023-09-12,Desk Lamp,Furniture,South,1,900,900,450.0
+ORD5637,2024-05-19,Notebook Pack,Stationery,East,1,250,250,137.5
+ORD5086,2023-08-14,Notebook Pack,Stationery,East,4,250,1000,550.0
+ORD5542,2024-03-25,Backpack,Accessories,East,5,1800,9000,3600.0
+ORD5431,2024-01-30,Laptop,Electronics,North,3,32000,96000,21120.0
+ORD5065,2023-08-03,Laptop,Electronics,West,3,32000,96000,21120.0
+ORD5715,2024-06-25,Notebook Pack,Stationery,West,4,250,1000,550.0
+ORD5205,2024-13-45,Headphones,Electronics,East,1,2500,2500,1125.0
+ORD5044,2023-07-23,Backpack,Accessories,East,5,1800,9000,3600.0
+ORD5027,2023-07-15,Notebook Pack,Stationery,East,3,250,750,412.5
+ORD5080,2023-08-11,Desk Lamp,Furniture,West,3,900,4050,1350.0
+ORD5437,2024-02-02,Headphones,Electronics,West,2,2500,5000,2250.0
+ORD5113,2023-08-28,Backpack,Accessories,East,3,1800,5400,2160.0
+ORD5204,2023-10-10,Desk Lamp,Furniture,West,3,900,2700,1350.0
+ORD5519,2024-03-13,Laptop,Electronics,South,5,32000,160000,35200.0
+ORD5720,2024-06-28,Notebook Pack,Stationery,South,4,250,1000,550.0
+ORD5670,2024-06-03,Backpack,Accessories,West,3,1800,5400,2160.0
+ORD5624,2024-05-09,Laptop,Electronics,East,2,32000,64000,14080.0
+ORD5411,2024-01-19,Office Chair,Furniture,,4,7800,31200,9360.0
+ORD5008,2023-07-06,Desk Lamp,Furniture,East,3,900,2700,1350.0
+ORD5073,2023-08-07,Headphones,Electronics,South,2,2500,5000,2250.0
+ORD5400,2024-01-14,Notebook Pack,Stationery,East,2,250,500,275.0
+ORD5118,2023-08-31,Backpack,Accessories,North,5,1800,9000,3600.0
+ORD5701,2024-06-18,Laptop,Electronics,West,3,32000,96000,21120.0
+ORD5206,2023-10-10,Backpack,Accessories,South,2,1800,3600,1440.0

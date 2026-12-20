@@ -1,0 +1,1501 @@
+Sale Date,Item,Type,Qty,Price
+01/01/2023,Notebook Pack,Stationery,4,249
+01/01/2023,Running Shoes,Sports,2,3499
+01/01/2023,Notebook Pack,Stationery,4,249
+01/01/2023,Running Shoes,Sports,2,3499
+01/01/2023,Smartphone Case,Electronics,2,399
+01/01/2023,Gel Pen Set,Stationery,2,149
+01/01/2023,Wireless Mouse,Electronics,4,799
+01/01/2023,Notebook Pack,Stationery,1,249
+01/01/2023,Yoga Mat,Sports,4,899
+01/01/2023,Wireless Mouse,Electronics,3,799
+01/01/2023,Water Bottle,Home & Kitchen,3,599
+02/01/2023,Gel Pen Set,Stationery,1,149
+02/01/2023,Water Bottle,Home & Kitchen,2,599
+02/01/2023,Water Bottle,Home & Kitchen,4,599
+02/01/2023,Notebook Pack,Stationery,1,249
+02/01/2023,Smartphone Case,Electronics,2,399
+02/01/2023,Bluetooth Headphones,Electronics,1,2499
+02/01/2023,Wireless Mouse,Electronics,4,799
+02/01/2023,Notebook Pack,Stationery,1,249
+03/01/2023,Lunch Box,Home & Kitchen,2,699
+03/01/2023,Bluetooth Headphones,Electronics,3,2499
+03/01/2023,Smartphone Case,Electronics,2,399
+04/01/2023,Gel Pen Set,Stationery,4,149
+04/01/2023,Yoga Mat,Sports,4,899
+04/01/2023,Wireless Mouse,Electronics,2,799
+04/01/2023,Wireless Mouse,Electronics,3,799
+04/01/2023,Notebook Pack,Stationery,2,249
+04/01/2023,Gel Pen Set,Stationery,3,149
+05/01/2023,Power Bank,Electronics,4,1499
+05/01/2023,Wireless Mouse,Electronics,1,799
+05/01/2023,Cookware Set,Home & Kitchen,1,3999
+05/01/2023,Bluetooth Headphones,Electronics,2,2499
+05/01/2023,Coffee Mug,Home & Kitchen,3,349
+05/01/2023,Cookware Set,Home & Kitchen,4,3999
+06/01/2023,Smartphone Case,Electronics,3,399
+06/01/2023,Cookware Set,Home & Kitchen,1,3999
+06/01/2023,Bluetooth Headphones,Electronics,3,2499
+06/01/2023,Water Bottle,Home & Kitchen,4,599
+06/01/2023,Bluetooth Headphones,Electronics,2,2499
+07/01/2023,Yoga Mat,Sports,3,899
+07/01/2023,Coffee Mug,Home & Kitchen,1,349
+07/01/2023,Notebook Pack,Stationery,3,249
+07/01/2023,Notebook Pack,Stationery,3,249
+07/01/2023,Wireless Mouse,Electronics,4,799
+07/01/2023,Smartphone Case,Electronics,2,399
+07/01/2023,Bluetooth Headphones,Electronics,3,2499
+07/01/2023,Coffee Mug,Home & Kitchen,2,349
+07/01/2023,Gel Pen Set,Stationery,4,149
+08/01/2023,Wireless Mouse,Electronics,2,799
+09/01/2023,Notebook Pack,Stationery,3,249
+09/01/2023,Coffee Mug,Home & Kitchen,3,349
+09/01/2023,Yoga Mat,Sports,1,899
+09/01/2023,Bluetooth Headphones,Electronics,4,2499
+09/01/2023,Wireless Mouse,Electronics,1,799
+09/01/2023,Notebook Pack,Stationery,3,249
+09/01/2023,Power Bank,Electronics,1,1499
+10/01/2023,Water Bottle,Home & Kitchen,3,599
+10/01/2023,Gel Pen Set,Stationery,4,149
+10/01/2023,Dumbbell Set,Sports,1,2999
+10/01/2023,Water Bottle,Home & Kitchen,2,599
+10/01/2023,Desk Organizer,Stationery,1,499
+10/01/2023,Dumbbell Set,Sports,3,2999
+11/01/2023,Bluetooth Headphones,Electronics,4,2499
+11/01/2023,Water Bottle,Home & Kitchen,1,599
+11/01/2023,Gel Pen Set,Stationery,1,149
+11/01/2023,Lunch Box,Home & Kitchen,3,699
+11/01/2023,Running Shoes,Sports,2,3499
+11/01/2023,Notebook Pack,Stationery,1,249
+11/01/2023,Lunch Box,Home & Kitchen,3,699
+11/01/2023,Yoga Mat,Sports,1,899
+12/01/2023,Bluetooth Headphones,Electronics,2,2499
+12/01/2023,Notebook Pack,Stationery,2,249
+12/01/2023,Smartphone Case,Electronics,4,399
+12/01/2023,Wireless Mouse,Electronics,1,799
+12/01/2023,Bluetooth Headphones,Electronics,3,2499
+12/01/2023,Coffee Mug,Home & Kitchen,4,349
+13/01/2023,Coffee Mug,Home & Kitchen,3,349
+13/01/2023,Coffee Mug,Home & Kitchen,4,349
+13/01/2023,Smartphone Case,Electronics,1,399
+13/01/2023,Lunch Box,Home & Kitchen,4,699
+13/01/2023,Wireless Mouse,Electronics,2,799
+14/01/2023,Smartphone Case,Electronics,3,399
+14/01/2023,Dumbbell Set,Sports,1,2999
+14/01/2023,Notebook Pack,Stationery,1,249
+14/01/2023,Dumbbell Set,Sports,3,2999
+14/01/2023,Lunch Box,Home & Kitchen,2,699
+15/01/2023,Office Chair,Furniture,1,6999
+15/01/2023,Laptop Stand,Electronics,3,1199
+15/01/2023,Gel Pen Set,Stationery,1,149
+15/01/2023,Desk Organizer,Stationery,4,499
+15/01/2023,Yoga Mat,Sports,4,899
+15/01/2023,Gel Pen Set,Stationery,3,149
+15/01/2023,Coffee Mug,Home & Kitchen,4,349
+16/01/2023,Water Bottle,Home & Kitchen,2,599
+16/01/2023,Bookshelf,Furniture,4,5499
+16/01/2023,Bluetooth Headphones,Electronics,3,2499
+16/01/2023,Coffee Mug,Home & Kitchen,3,349
+16/01/2023,Smartphone Case,Electronics,4,399
+17/01/2023,Coffee Mug,Home & Kitchen,4,349
+17/01/2023,Wireless Mouse,Electronics,1,799
+17/01/2023,Water Bottle,Home & Kitchen,3,599
+17/01/2023,Bookshelf,Furniture,3,5499
+17/01/2023,Notebook Pack,Stationery,4,249
+17/01/2023,Gel Pen Set,Stationery,1,149
+17/01/2023,Gel Pen Set,Stationery,1,149
+17/01/2023,Smartphone Case,Electronics,1,399
+17/01/2023,Notebook Pack,Stationery,1,249
+18/01/2023,Running Shoes,Sports,1,3499
+18/01/2023,Water Bottle,Home & Kitchen,1,599
+18/01/2023,Yoga Mat,Sports,3,899
+18/01/2023,Study Desk,Furniture,2,8999
+18/01/2023,Desk Organizer,Stationery,3,499
+19/01/2023,Gel Pen Set,Stationery,3,149
+19/01/2023,Yoga Mat,Sports,2,899
+19/01/2023,Notebook Pack,Stationery,1,249
+19/01/2023,Water Bottle,Home & Kitchen,2,599
+19/01/2023,Gel Pen Set,Stationery,2,149
+19/01/2023,Laptop Stand,Electronics,4,1199
+19/01/2023,Coffee Mug,Home & Kitchen,1,349
+19/01/2023,Coffee Mug,Home & Kitchen,3,349
+19/01/2023,Wireless Mouse,Electronics,4,799
+19/01/2023,Water Bottle,Home & Kitchen,3,599
+19/01/2023,Power Bank,Electronics,3,1499
+20/01/2023,Study Desk,Furniture,3,8999
+20/01/2023,Lunch Box,Home & Kitchen,3,699
+21/01/2023,Gel Pen Set,Stationery,1,149
+21/01/2023,Wireless Mouse,Electronics,2,799
+21/01/2023,Wireless Mouse,Electronics,1,799
+21/01/2023,Smartphone Case,Electronics,2,399
+21/01/2023,Wireless Mouse,Electronics,4,799
+21/01/2023,Gel Pen Set,Stationery,1,149
+21/01/2023,Water Bottle,Home & Kitchen,2,599
+21/01/2023,Gel Pen Set,Stationery,2,149
+21/01/2023,Lunch Box,Home & Kitchen,3,699
+21/01/2023,Gel Pen Set,Stationery,1,149
+22/01/2023,Smartphone Case,Electronics,1,399
+22/01/2023,Running Shoes,Sports,4,3499
+22/01/2023,Power Bank,Electronics,1,1499
+22/01/2023,Gel Pen Set,Stationery,2,149
+22/01/2023,Coffee Mug,Home & Kitchen,3,349
+22/01/2023,Gel Pen Set,Stationery,1,149
+22/01/2023,Yoga Mat,Sports,2,899
+22/01/2023,Water Bottle,Home & Kitchen,1,599
+23/01/2023,Smartphone Case,Electronics,1,399
+24/01/2023,Gel Pen Set,Stationery,4,149
+24/01/2023,Power Bank,Electronics,4,1499
+24/01/2023,Cookware Set,Home & Kitchen,2,3999
+24/01/2023,Smartphone Case,Electronics,4,399
+24/01/2023,Laptop Stand,Electronics,3,1199
+25/01/2023,Dumbbell Set,Sports,2,2999
+25/01/2023,Wireless Mouse,Electronics,3,799
+25/01/2023,Gel Pen Set,Stationery,4,149
+25/01/2023,Lunch Box,Home & Kitchen,3,699
+25/01/2023,Notebook Pack,Stationery,2,249
+25/01/2023,Notebook Pack,Stationery,2,249
+25/01/2023,Water Bottle,Home & Kitchen,2,599
+25/01/2023,Water Bottle,Home & Kitchen,3,599
+25/01/2023,Notebook Pack,Stationery,3,249
+25/01/2023,Yoga Mat,Sports,3,899
+25/01/2023,Smartphone Case,Electronics,1,399
+26/01/2023,Power Bank,Electronics,3,1499
+26/01/2023,Power Bank,Electronics,1,1499
+26/01/2023,Desk Organizer,Stationery,1,499
+26/01/2023,Wireless Mouse,Electronics,4,799
+26/01/2023,Coffee Mug,Home & Kitchen,3,349
+26/01/2023,Lunch Box,Home & Kitchen,2,699
+27/01/2023,Notebook Pack,Stationery,4,249
+27/01/2023,Gel Pen Set,Stationery,3,149
+27/01/2023,Power Bank,Electronics,1,1499
+27/01/2023,Dumbbell Set,Sports,2,2999
+27/01/2023,Power Bank,Electronics,3,1499
+27/01/2023,Power Bank,Electronics,4,1499
+27/01/2023,Dumbbell Set,Sports,1,2999
+28/01/2023,Office Chair,Furniture,4,6999
+28/01/2023,Smartphone Case,Electronics,4,399
+29/01/2023,Water Bottle,Home & Kitchen,2,599
+29/01/2023,Dumbbell Set,Sports,3,2999
+29/01/2023,Notebook Pack,Stationery,2,249
+29/01/2023,Notebook Pack,Stationery,1,249
+29/01/2023,Desk Organizer,Stationery,4,499
+29/01/2023,Desk Organizer,Stationery,2,499
+30/01/2023,Notebook Pack,Stationery,1,249
+30/01/2023,Water Bottle,Home & Kitchen,3,599
+30/01/2023,Running Shoes,Sports,3,3499
+30/01/2023,Laptop Stand,Electronics,2,1199
+31/01/2023,Coffee Mug,Home & Kitchen,4,349
+31/01/2023,Water Bottle,Home & Kitchen,3,599
+01/02/2023,Dumbbell Set,Sports,3,2999
+01/02/2023,Notebook Pack,Stationery,4,249
+01/02/2023,Notebook Pack,Stationery,3,249
+01/02/2023,Smartphone Case,Electronics,4,399
+02/02/2023,Power Bank,Electronics,1,1499
+02/02/2023,Lunch Box,Home & Kitchen,1,699
+02/02/2023,Running Shoes,Sports,3,3499
+02/02/2023,Desk Organizer,Stationery,2,499
+02/02/2023,Smartphone Case,Electronics,1,399
+02/02/2023,Wireless Mouse,Electronics,4,799
+02/02/2023,Smartphone Case,Electronics,3,399
+02/02/2023,Smartphone Case,Electronics,1,399
+02/02/2023,Yoga Mat,Sports,4,899
+02/02/2023,Lunch Box,Home & Kitchen,3,699
+03/02/2023,Cookware Set,Home & Kitchen,4,3999
+03/02/2023,Office Chair,Furniture,4,6999
+03/02/2023,Study Desk,Furniture,2,8999
+03/02/2023,Lunch Box,Home & Kitchen,2,699
+03/02/2023,Wireless Mouse,Electronics,1,799
+03/02/2023,Wireless Mouse,Electronics,2,799
+04/02/2023,Water Bottle,Home & Kitchen,2,599
+04/02/2023,Power Bank,Electronics,3,1499
+04/02/2023,Bluetooth Headphones,Electronics,4,2499
+04/02/2023,Lunch Box,Home & Kitchen,3,699
+04/02/2023,Power Bank,Electronics,2,1499
+04/02/2023,Running Shoes,Sports,4,3499
+04/02/2023,Coffee Mug,Home & Kitchen,2,349
+04/02/2023,Smartphone Case,Electronics,1,399
+04/02/2023,Notebook Pack,Stationery,3,249
+05/02/2023,Yoga Mat,Sports,2,899
+05/02/2023,Cookware Set,Home & Kitchen,1,3999
+05/02/2023,Power Bank,Electronics,2,1499
+05/02/2023,Smartphone Case,Electronics,3,399
+05/02/2023,Bluetooth Headphones,Electronics,3,2499
+05/02/2023,Wireless Mouse,Electronics,2,799
+05/02/2023,Desk Organizer,Stationery,1,499
+06/02/2023,Gel Pen Set,Stationery,2,149
+06/02/2023,Coffee Mug,Home & Kitchen,4,349
+06/02/2023,Smartphone Case,Electronics,4,399
+06/02/2023,Wireless Mouse,Electronics,1,799
+07/02/2023,Notebook Pack,Stationery,2,249
+07/02/2023,Coffee Mug,Home & Kitchen,1,349
+07/02/2023,Notebook Pack,Stationery,2,249
+07/02/2023,Office Chair,Furniture,2,6999
+08/02/2023,Notebook Pack,Stationery,3,249
+08/02/2023,Lunch Box,Home & Kitchen,3,699
+08/02/2023,Wireless Mouse,Electronics,3,799
+09/02/2023,Gel Pen Set,Stationery,1,149
+09/02/2023,Wireless Mouse,Electronics,2,799
+10/02/2023,Coffee Mug,Home & Kitchen,3,349
+10/02/2023,Gel Pen Set,Stationery,1,149
+10/02/2023,Bookshelf,Furniture,2,5499
+10/02/2023,Lunch Box,Home & Kitchen,1,699
+10/02/2023,Gel Pen Set,Stationery,1,149
+10/02/2023,Smartphone Case,Electronics,4,399
+11/02/2023,Smartphone Case,Electronics,2,399
+11/02/2023,Bluetooth Headphones,Electronics,3,2499
+11/02/2023,Water Bottle,Home & Kitchen,3,599
+11/02/2023,Notebook Pack,Stationery,4,249
+11/02/2023,Yoga Mat,Sports,2,899
+11/02/2023,Wireless Mouse,Electronics,2,799
+12/02/2023,Gel Pen Set,Stationery,3,149
+12/02/2023,Bluetooth Headphones,Electronics,3,2499
+12/02/2023,Running Shoes,Sports,2,3499
+13/02/2023,Desk Organizer,Stationery,4,499
+13/02/2023,Study Desk,Furniture,1,8999
+13/02/2023,Desk Organizer,Stationery,4,499
+13/02/2023,Gel Pen Set,Stationery,2,149
+13/02/2023,Notebook Pack,Stationery,1,249
+13/02/2023,Water Bottle,Home & Kitchen,4,599
+13/02/2023,Smartphone Case,Electronics,2,399
+13/02/2023,Smartphone Case,Electronics,1,399
+14/02/2023,Desk Organizer,Stationery,2,499
+14/02/2023,Water Bottle,Home & Kitchen,3,599
+14/02/2023,Smartphone Case,Electronics,2,399
+14/02/2023,Gel Pen Set,Stationery,1,149
+14/02/2023,Yoga Mat,Sports,4,899
+14/02/2023,Notebook Pack,Stationery,4,249
+14/02/2023,Yoga Mat,Sports,2,899
+15/02/2023,Coffee Mug,Home & Kitchen,2,349
+15/02/2023,Power Bank,Electronics,2,1499
+15/02/2023,Smartphone Case,Electronics,4,399
+15/02/2023,Laptop Stand,Electronics,4,1199
+15/02/2023,Wireless Mouse,Electronics,2,799
+15/02/2023,Bluetooth Headphones,Electronics,1,2499
+15/02/2023,Smartphone Case,Electronics,1,399
+15/02/2023,Power Bank,Electronics,2,1499
+15/02/2023,Smartphone Case,Electronics,1,399
+15/02/2023,Gel Pen Set,Stationery,1,149
+16/02/2023,Desk Organizer,Stationery,3,499
+16/02/2023,Notebook Pack,Stationery,1,249
+16/02/2023,Bluetooth Headphones,Electronics,3,2499
+16/02/2023,Gel Pen Set,Stationery,3,149
+17/02/2023,Running Shoes,Sports,3,3499
+17/02/2023,Gel Pen Set,Stationery,3,149
+17/02/2023,Notebook Pack,Stationery,4,249
+17/02/2023,Wireless Mouse,Electronics,2,799
+18/02/2023,Smartphone Case,Electronics,4,399
+18/02/2023,Bookshelf,Furniture,3,5499
+18/02/2023,Lunch Box,Home & Kitchen,3,699
+18/02/2023,Coffee Mug,Home & Kitchen,3,349
+18/02/2023,Gel Pen Set,Stationery,1,149
+18/02/2023,Water Bottle,Home & Kitchen,4,599
+18/02/2023,Dumbbell Set,Sports,4,2999
+19/02/2023,Notebook Pack,Stationery,2,249
+19/02/2023,Coffee Mug,Home & Kitchen,3,349
+19/02/2023,Yoga Mat,Sports,4,899
+19/02/2023,Bluetooth Headphones,Electronics,2,2499
+19/02/2023,Smartphone Case,Electronics,1,399
+19/02/2023,Yoga Mat,Sports,1,899
+19/02/2023,Coffee Mug,Home & Kitchen,3,349
+20/02/2023,Water Bottle,Home & Kitchen,1,599
+20/02/2023,Notebook Pack,Stationery,4,249
+20/02/2023,Office Chair,Furniture,1,6999
+20/02/2023,Study Desk,Furniture,4,8999
+20/02/2023,Notebook Pack,Stationery,3,249
+20/02/2023,Smartphone Case,Electronics,2,399
+20/02/2023,Water Bottle,Home & Kitchen,1,599
+20/02/2023,Gel Pen Set,Stationery,3,149
+21/02/2023,Power Bank,Electronics,4,1499
+21/02/2023,Notebook Pack,Stationery,2,249
+22/02/2023,Bluetooth Headphones,Electronics,1,2499
+22/02/2023,Study Desk,Furniture,4,8999
+22/02/2023,Dumbbell Set,Sports,2,2999
+22/02/2023,Notebook Pack,Stationery,2,249
+22/02/2023,Yoga Mat,Sports,3,899
+23/02/2023,Lunch Box,Home & Kitchen,3,699
+23/02/2023,Desk Organizer,Stationery,2,499
+24/02/2023,Smartphone Case,Electronics,2,399
+24/02/2023,Office Chair,Furniture,4,6999
+24/02/2023,Smartphone Case,Electronics,2,399
+25/02/2023,Gel Pen Set,Stationery,4,149
+25/02/2023,Notebook Pack,Stationery,3,249
+25/02/2023,Notebook Pack,Stationery,3,249
+25/02/2023,Notebook Pack,Stationery,3,249
+25/02/2023,Water Bottle,Home & Kitchen,3,599
+25/02/2023,Gel Pen Set,Stationery,2,149
+25/02/2023,Lunch Box,Home & Kitchen,4,699
+27/02/2023,Laptop Stand,Electronics,2,1199
+27/02/2023,Office Chair,Furniture,2,6999
+27/02/2023,Gel Pen Set,Stationery,4,149
+27/02/2023,Running Shoes,Sports,2,3499
+27/02/2023,Dumbbell Set,Sports,1,2999
+28/02/2023,Smartphone Case,Electronics,3,399
+28/02/2023,Coffee Mug,Home & Kitchen,1,349
+28/02/2023,Power Bank,Electronics,2,1499
+28/02/2023,Notebook Pack,Stationery,1,249
+28/02/2023,Wireless Mouse,Electronics,4,799
+28/02/2023,Notebook Pack,Stationery,3,249
+28/02/2023,Smartphone Case,Electronics,4,399
+28/02/2023,Coffee Mug,Home & Kitchen,1,349
+28/02/2023,Gel Pen Set,Stationery,3,149
+28/02/2023,Running Shoes,Sports,4,3499
+01/03/2023,Wireless Mouse,Electronics,2,799
+01/03/2023,Lunch Box,Home & Kitchen,3,699
+01/03/2023,Smartphone Case,Electronics,2,399
+01/03/2023,Study Desk,Furniture,2,8999
+01/03/2023,Gel Pen Set,Stationery,3,149
+02/03/2023,Wireless Mouse,Electronics,3,799
+02/03/2023,Yoga Mat,Sports,1,899
+02/03/2023,Running Shoes,Sports,2,3499
+02/03/2023,Coffee Mug,Home & Kitchen,1,349
+02/03/2023,Desk Organizer,Stationery,3,499
+02/03/2023,Smartphone Case,Electronics,2,399
+03/03/2023,Wireless Mouse,Electronics,2,799
+03/03/2023,Laptop Stand,Electronics,3,1199
+04/03/2023,Water Bottle,Home & Kitchen,1,599
+04/03/2023,Desk Organizer,Stationery,2,499
+04/03/2023,Gel Pen Set,Stationery,1,149
+04/03/2023,Notebook Pack,Stationery,3,249
+04/03/2023,Dumbbell Set,Sports,2,2999
+04/03/2023,Notebook Pack,Stationery,4,249
+05/03/2023,Gel Pen Set,Stationery,1,149
+05/03/2023,Gel Pen Set,Stationery,1,149
+05/03/2023,Wireless Mouse,Electronics,1,799
+05/03/2023,Notebook Pack,Stationery,1,249
+05/03/2023,Smartphone Case,Electronics,3,399
+05/03/2023,Notebook Pack,Stationery,4,249
+05/03/2023,Gel Pen Set,Stationery,2,149
+05/03/2023,Notebook Pack,Stationery,3,249
+06/03/2023,Bluetooth Headphones,Electronics,3,2499
+06/03/2023,Study Desk,Furniture,3,8999
+06/03/2023,Desk Organizer,Stationery,1,499
+06/03/2023,Bookshelf,Furniture,2,5499
+07/03/2023,Notebook Pack,Stationery,4,249
+07/03/2023,Desk Organizer,Stationery,1,499
+07/03/2023,Power Bank,Electronics,2,1499
+07/03/2023,Power Bank,Electronics,1,1499
+09/03/2023,Lunch Box,Home & Kitchen,4,699
+09/03/2023,Notebook Pack,Stationery,4,249
+09/03/2023,Coffee Mug,Home & Kitchen,4,349
+09/03/2023,Coffee Mug,Home & Kitchen,2,349
+09/03/2023,Wireless Mouse,Electronics,2,799
+09/03/2023,Lunch Box,Home & Kitchen,2,699
+09/03/2023,Laptop Stand,Electronics,1,1199
+09/03/2023,Power Bank,Electronics,2,1499
+09/03/2023,Coffee Mug,Home & Kitchen,4,349
+09/03/2023,Office Chair,Furniture,2,6999
+10/03/2023,Gel Pen Set,Stationery,1,149
+10/03/2023,Gel Pen Set,Stationery,1,149
+10/03/2023,Bluetooth Headphones,Electronics,3,2499
+10/03/2023,Notebook Pack,Stationery,4,249
+10/03/2023,Gel Pen Set,Stationery,2,149
+10/03/2023,Yoga Mat,Sports,4,899
+11/03/2023,Notebook Pack,Stationery,2,249
+11/03/2023,Gel Pen Set,Stationery,2,149
+11/03/2023,Water Bottle,Home & Kitchen,2,599
+11/03/2023,Notebook Pack,Stationery,2,249
+11/03/2023,Cookware Set,Home & Kitchen,3,3999
+11/03/2023,Desk Organizer,Stationery,1,499
+11/03/2023,Wireless Mouse,Electronics,3,799
+11/03/2023,Desk Organizer,Stationery,2,499
+11/03/2023,Bookshelf,Furniture,4,5499
+12/03/2023,Laptop Stand,Electronics,1,1199
+12/03/2023,Water Bottle,Home & Kitchen,2,599
+12/03/2023,Coffee Mug,Home & Kitchen,1,349
+12/03/2023,Wireless Mouse,Electronics,1,799
+12/03/2023,Gel Pen Set,Stationery,4,149
+12/03/2023,Laptop Stand,Electronics,3,1199
+12/03/2023,Cookware Set,Home & Kitchen,1,3999
+12/03/2023,Notebook Pack,Stationery,2,249
+12/03/2023,Notebook Pack,Stationery,1,249
+12/03/2023,Smartphone Case,Electronics,1,399
+13/03/2023,Gel Pen Set,Stationery,2,149
+13/03/2023,Power Bank,Electronics,2,1499
+14/03/2023,Water Bottle,Home & Kitchen,4,599
+14/03/2023,Wireless Mouse,Electronics,4,799
+14/03/2023,Smartphone Case,Electronics,3,399
+14/03/2023,Running Shoes,Sports,2,3499
+14/03/2023,Gel Pen Set,Stationery,1,149
+14/03/2023,Water Bottle,Home & Kitchen,1,599
+15/03/2023,Bookshelf,Furniture,1,5499
+15/03/2023,Lunch Box,Home & Kitchen,3,699
+15/03/2023,Gel Pen Set,Stationery,1,149
+15/03/2023,Coffee Mug,Home & Kitchen,3,349
+15/03/2023,Lunch Box,Home & Kitchen,1,699
+16/03/2023,Power Bank,Electronics,4,1499
+16/03/2023,Water Bottle,Home & Kitchen,4,599
+16/03/2023,Smartphone Case,Electronics,4,399
+16/03/2023,Water Bottle,Home & Kitchen,4,599
+16/03/2023,Power Bank,Electronics,1,1499
+17/03/2023,Dumbbell Set,Sports,2,2999
+17/03/2023,Lunch Box,Home & Kitchen,2,699
+17/03/2023,Notebook Pack,Stationery,4,249
+17/03/2023,Gel Pen Set,Stationery,4,149
+17/03/2023,Gel Pen Set,Stationery,4,149
+17/03/2023,Gel Pen Set,Stationery,4,149
+17/03/2023,Desk Organizer,Stationery,4,499
+17/03/2023,Bookshelf,Furniture,4,5499
+17/03/2023,Notebook Pack,Stationery,4,249
+17/03/2023,Water Bottle,Home & Kitchen,1,599
+18/03/2023,Gel Pen Set,Stationery,1,149
+18/03/2023,Gel Pen Set,Stationery,3,149
+18/03/2023,Bookshelf,Furniture,4,5499
+18/03/2023,Power Bank,Electronics,4,1499
+18/03/2023,Gel Pen Set,Stationery,4,149
+18/03/2023,Smartphone Case,Electronics,3,399
+18/03/2023,Bluetooth Headphones,Electronics,3,2499
+19/03/2023,Yoga Mat,Sports,2,899
+19/03/2023,Desk Organizer,Stationery,1,499
+19/03/2023,Gel Pen Set,Stationery,1,149
+19/03/2023,Notebook Pack,Stationery,3,249
+19/03/2023,Smartphone Case,Electronics,1,399
+19/03/2023,Gel Pen Set,Stationery,2,149
+19/03/2023,Lunch Box,Home & Kitchen,3,699
+19/03/2023,Bookshelf,Furniture,3,5499
+19/03/2023,Wireless Mouse,Electronics,4,799
+19/03/2023,Gel Pen Set,Stationery,4,149
+19/03/2023,Wireless Mouse,Electronics,3,799
+20/03/2023,Notebook Pack,Stationery,1,249
+20/03/2023,Cookware Set,Home & Kitchen,4,3999
+21/03/2023,Gel Pen Set,Stationery,1,149
+21/03/2023,Gel Pen Set,Stationery,1,149
+21/03/2023,Notebook Pack,Stationery,3,249
+21/03/2023,Smartphone Case,Electronics,2,399
+21/03/2023,Lunch Box,Home & Kitchen,2,699
+21/03/2023,Power Bank,Electronics,4,1499
+21/03/2023,Power Bank,Electronics,4,1499
+22/03/2023,Coffee Mug,Home & Kitchen,2,349
+22/03/2023,Notebook Pack,Stationery,4,249
+22/03/2023,Coffee Mug,Home & Kitchen,2,349
+22/03/2023,Notebook Pack,Stationery,2,249
+22/03/2023,Notebook Pack,Stationery,2,249
+22/03/2023,Notebook Pack,Stationery,3,249
+22/03/2023,Coffee Mug,Home & Kitchen,3,349
+22/03/2023,Wireless Mouse,Electronics,4,799
+23/03/2023,Coffee Mug,Home & Kitchen,2,349
+23/03/2023,Smartphone Case,Electronics,3,399
+23/03/2023,Cookware Set,Home & Kitchen,2,3999
+23/03/2023,Power Bank,Electronics,3,1499
+23/03/2023,Wireless Mouse,Electronics,4,799
+24/03/2023,Gel Pen Set,Stationery,4,149
+24/03/2023,Wireless Mouse,Electronics,3,799
+24/03/2023,Smartphone Case,Electronics,2,399
+24/03/2023,Lunch Box,Home & Kitchen,2,699
+24/03/2023,Coffee Mug,Home & Kitchen,2,349
+25/03/2023,Gel Pen Set,Stationery,4,149
+25/03/2023,Coffee Mug,Home & Kitchen,3,349
+25/03/2023,Bluetooth Headphones,Electronics,3,2499
+25/03/2023,Wireless Mouse,Electronics,1,799
+25/03/2023,Bluetooth Headphones,Electronics,3,2499
+25/03/2023,Smartphone Case,Electronics,1,399
+25/03/2023,Gel Pen Set,Stationery,3,149
+26/03/2023,Yoga Mat,Sports,3,899
+26/03/2023,Smartphone Case,Electronics,4,399
+27/03/2023,Wireless Mouse,Electronics,3,799
+27/03/2023,Water Bottle,Home & Kitchen,4,599
+27/03/2023,Wireless Mouse,Electronics,4,799
+27/03/2023,Notebook Pack,Stationery,1,249
+27/03/2023,Water Bottle,Home & Kitchen,4,599
+28/03/2023,Bookshelf,Furniture,2,5499
+28/03/2023,Notebook Pack,Stationery,1,249
+28/03/2023,Power Bank,Electronics,4,1499
+28/03/2023,Water Bottle,Home & Kitchen,4,599
+28/03/2023,Bookshelf,Furniture,4,5499
+29/03/2023,Notebook Pack,Stationery,2,249
+29/03/2023,Office Chair,Furniture,3,6999
+29/03/2023,Yoga Mat,Sports,3,899
+29/03/2023,Notebook Pack,Stationery,1,249
+29/03/2023,Smartphone Case,Electronics,2,399
+29/03/2023,Bluetooth Headphones,Electronics,4,2499
+29/03/2023,Smartphone Case,Electronics,4,399
+29/03/2023,Desk Organizer,Stationery,3,499
+29/03/2023,Gel Pen Set,Stationery,2,149
+30/03/2023,Gel Pen Set,Stationery,2,149
+30/03/2023,Smartphone Case,Electronics,3,399
+30/03/2023,Running Shoes,Sports,1,3499
+30/03/2023,Water Bottle,Home & Kitchen,4,599
+30/03/2023,Water Bottle,Home & Kitchen,3,599
+30/03/2023,Smartphone Case,Electronics,3,399
+30/03/2023,Smartphone Case,Electronics,1,399
+30/03/2023,Power Bank,Electronics,2,1499
+31/03/2023,Power Bank,Electronics,3,1499
+31/03/2023,Water Bottle,Home & Kitchen,3,599
+31/03/2023,Laptop Stand,Electronics,1,1199
+31/03/2023,Bluetooth Headphones,Electronics,4,2499
+31/03/2023,Yoga Mat,Sports,1,899
+31/03/2023,Power Bank,Electronics,3,1499
+31/03/2023,Gel Pen Set,Stationery,4,149
+31/03/2023,Office Chair,Furniture,3,6999
+01/04/2023,Running Shoes,Sports,4,3499
+01/04/2023,Coffee Mug,Home & Kitchen,1,349
+01/04/2023,Lunch Box,Home & Kitchen,1,699
+01/04/2023,Desk Organizer,Stationery,1,499
+01/04/2023,Yoga Mat,Sports,3,899
+01/04/2023,Coffee Mug,Home & Kitchen,2,349
+01/04/2023,Gel Pen Set,Stationery,1,149
+01/04/2023,Power Bank,Electronics,4,1499
+01/04/2023,Lunch Box,Home & Kitchen,1,699
+01/04/2023,Office Chair,Furniture,3,6999
+01/04/2023,Power Bank,Electronics,2,1499
+02/04/2023,Cookware Set,Home & Kitchen,3,3999
+02/04/2023,Smartphone Case,Electronics,4,399
+02/04/2023,Cookware Set,Home & Kitchen,1,3999
+02/04/2023,Water Bottle,Home & Kitchen,1,599
+02/04/2023,Desk Organizer,Stationery,1,499
+02/04/2023,Lunch Box,Home & Kitchen,3,699
+02/04/2023,Gel Pen Set,Stationery,4,149
+03/04/2023,Water Bottle,Home & Kitchen,1,599
+03/04/2023,Smartphone Case,Electronics,2,399
+03/04/2023,Dumbbell Set,Sports,3,2999
+03/04/2023,Smartphone Case,Electronics,3,399
+03/04/2023,Office Chair,Furniture,4,6999
+03/04/2023,Power Bank,Electronics,2,1499
+04/04/2023,Gel Pen Set,Stationery,2,149
+04/04/2023,Lunch Box,Home & Kitchen,3,699
+04/04/2023,Yoga Mat,Sports,2,899
+04/04/2023,Coffee Mug,Home & Kitchen,1,349
+04/04/2023,Gel Pen Set,Stationery,3,149
+04/04/2023,Laptop Stand,Electronics,3,1199
+04/04/2023,Bluetooth Headphones,Electronics,1,2499
+04/04/2023,Smartphone Case,Electronics,2,399
+05/04/2023,Gel Pen Set,Stationery,3,149
+05/04/2023,Yoga Mat,Sports,3,899
+05/04/2023,Lunch Box,Home & Kitchen,1,699
+05/04/2023,Bluetooth Headphones,Electronics,4,2499
+05/04/2023,Wireless Mouse,Electronics,1,799
+06/04/2023,Bluetooth Headphones,Electronics,3,2499
+06/04/2023,Bluetooth Headphones,Electronics,3,2499
+06/04/2023,Lunch Box,Home & Kitchen,1,699
+06/04/2023,Power Bank,Electronics,1,1499
+07/04/2023,Laptop Stand,Electronics,1,1199
+07/04/2023,Bluetooth Headphones,Electronics,2,2499
+07/04/2023,Coffee Mug,Home & Kitchen,1,349
+07/04/2023,Smartphone Case,Electronics,1,399
+07/04/2023,Power Bank,Electronics,4,1499
+07/04/2023,Water Bottle,Home & Kitchen,2,599
+07/04/2023,Study Desk,Furniture,1,8999
+08/04/2023,Wireless Mouse,Electronics,2,799
+08/04/2023,Desk Organizer,Stationery,3,499
+08/04/2023,Gel Pen Set,Stationery,1,149
+08/04/2023,Running Shoes,Sports,2,3499
+08/04/2023,Desk Organizer,Stationery,1,499
+08/04/2023,Gel Pen Set,Stationery,3,149
+09/04/2023,Yoga Mat,Sports,4,899
+09/04/2023,Laptop Stand,Electronics,2,1199
+09/04/2023,Wireless Mouse,Electronics,3,799
+09/04/2023,Laptop Stand,Electronics,4,1199
+10/04/2023,Notebook Pack,Stationery,2,249
+10/04/2023,Gel Pen Set,Stationery,3,149
+10/04/2023,Smartphone Case,Electronics,4,399
+10/04/2023,Office Chair,Furniture,3,6999
+10/04/2023,Dumbbell Set,Sports,1,2999
+10/04/2023,Power Bank,Electronics,1,1499
+10/04/2023,Gel Pen Set,Stationery,3,149
+10/04/2023,Gel Pen Set,Stationery,3,149
+10/04/2023,Gel Pen Set,Stationery,2,149
+10/04/2023,Office Chair,Furniture,3,6999
+10/04/2023,Notebook Pack,Stationery,3,249
+10/04/2023,Bluetooth Headphones,Electronics,1,2499
+10/04/2023,Water Bottle,Home & Kitchen,4,599
+11/04/2023,Wireless Mouse,Electronics,3,799
+11/04/2023,Wireless Mouse,Electronics,1,799
+11/04/2023,Wireless Mouse,Electronics,1,799
+11/04/2023,Laptop Stand,Electronics,3,1199
+11/04/2023,Bluetooth Headphones,Electronics,3,2499
+11/04/2023,Coffee Mug,Home & Kitchen,2,349
+12/04/2023,Cookware Set,Home & Kitchen,3,3999
+12/04/2023,Office Chair,Furniture,2,6999
+12/04/2023,Office Chair,Furniture,1,6999
+12/04/2023,Gel Pen Set,Stationery,4,149
+12/04/2023,Wireless Mouse,Electronics,1,799
+13/04/2023,Desk Organizer,Stationery,4,499
+13/04/2023,Notebook Pack,Stationery,2,249
+13/04/2023,Lunch Box,Home & Kitchen,4,699
+14/04/2023,Wireless Mouse,Electronics,3,799
+14/04/2023,Gel Pen Set,Stationery,4,149
+14/04/2023,Notebook Pack,Stationery,4,249
+14/04/2023,Water Bottle,Home & Kitchen,4,599
+14/04/2023,Lunch Box,Home & Kitchen,4,699
+14/04/2023,Water Bottle,Home & Kitchen,3,599
+14/04/2023,Coffee Mug,Home & Kitchen,3,349
+14/04/2023,Yoga Mat,Sports,2,899
+14/04/2023,Wireless Mouse,Electronics,1,799
+14/04/2023,Yoga Mat,Sports,4,899
+14/04/2023,Gel Pen Set,Stationery,3,149
+15/04/2023,Office Chair,Furniture,1,6999
+15/04/2023,Smartphone Case,Electronics,1,399
+15/04/2023,Smartphone Case,Electronics,2,399
+16/04/2023,Yoga Mat,Sports,3,899
+16/04/2023,Yoga Mat,Sports,4,899
+16/04/2023,Gel Pen Set,Stationery,3,149
+16/04/2023,Lunch Box,Home & Kitchen,4,699
+16/04/2023,Lunch Box,Home & Kitchen,2,699
+16/04/2023,Coffee Mug,Home & Kitchen,2,349
+16/04/2023,Notebook Pack,Stationery,1,249
+16/04/2023,Running Shoes,Sports,3,3499
+16/04/2023,Coffee Mug,Home & Kitchen,1,349
+16/04/2023,Notebook Pack,Stationery,1,249
+16/04/2023,Bluetooth Headphones,Electronics,2,2499
+17/04/2023,Gel Pen Set,Stationery,3,149
+17/04/2023,Gel Pen Set,Stationery,4,149
+17/04/2023,Dumbbell Set,Sports,3,2999
+18/04/2023,Notebook Pack,Stationery,2,249
+18/04/2023,Coffee Mug,Home & Kitchen,3,349
+18/04/2023,Smartphone Case,Electronics,3,399
+19/04/2023,Notebook Pack,Stationery,2,249
+19/04/2023,Cookware Set,Home & Kitchen,4,3999
+19/04/2023,Lunch Box,Home & Kitchen,1,699
+19/04/2023,Gel Pen Set,Stationery,1,149
+19/04/2023,Smartphone Case,Electronics,4,399
+19/04/2023,Lunch Box,Home & Kitchen,4,699
+19/04/2023,Smartphone Case,Electronics,2,399
+19/04/2023,Desk Organizer,Stationery,2,499
+20/04/2023,Laptop Stand,Electronics,3,1199
+20/04/2023,Gel Pen Set,Stationery,1,149
+20/04/2023,Gel Pen Set,Stationery,1,149
+20/04/2023,Water Bottle,Home & Kitchen,4,599
+21/04/2023,Lunch Box,Home & Kitchen,2,699
+21/04/2023,Bluetooth Headphones,Electronics,3,2499
+21/04/2023,Desk Organizer,Stationery,2,499
+21/04/2023,Bluetooth Headphones,Electronics,2,2499
+21/04/2023,Lunch Box,Home & Kitchen,4,699
+21/04/2023,Notebook Pack,Stationery,2,249
+21/04/2023,Wireless Mouse,Electronics,4,799
+21/04/2023,Cookware Set,Home & Kitchen,4,3999
+21/04/2023,Dumbbell Set,Sports,4,2999
+21/04/2023,Lunch Box,Home & Kitchen,3,699
+21/04/2023,Office Chair,Furniture,1,6999
+21/04/2023,Bluetooth Headphones,Electronics,3,2499
+21/04/2023,Dumbbell Set,Sports,3,2999
+21/04/2023,Water Bottle,Home & Kitchen,3,599
+21/04/2023,Power Bank,Electronics,2,1499
+21/04/2023,Smartphone Case,Electronics,2,399
+21/04/2023,Bluetooth Headphones,Electronics,1,2499
+21/04/2023,Office Chair,Furniture,1,6999
+21/04/2023,Yoga Mat,Sports,1,899
+21/04/2023,Running Shoes,Sports,1,3499
+22/04/2023,Water Bottle,Home & Kitchen,1,599
+22/04/2023,Notebook Pack,Stationery,2,249
+22/04/2023,Notebook Pack,Stationery,2,249
+22/04/2023,Laptop Stand,Electronics,3,1199
+22/04/2023,Desk Organizer,Stationery,4,499
+22/04/2023,Dumbbell Set,Sports,3,2999
+22/04/2023,Power Bank,Electronics,3,1499
+22/04/2023,Water Bottle,Home & Kitchen,4,599
+22/04/2023,Water Bottle,Home & Kitchen,2,599
+23/04/2023,Gel Pen Set,Stationery,4,149
+23/04/2023,Bluetooth Headphones,Electronics,3,2499
+23/04/2023,Notebook Pack,Stationery,4,249
+23/04/2023,Running Shoes,Sports,1,3499
+23/04/2023,Water Bottle,Home & Kitchen,1,599
+23/04/2023,Notebook Pack,Stationery,1,249
+23/04/2023,Yoga Mat,Sports,1,899
+24/04/2023,Smartphone Case,Electronics,2,399
+24/04/2023,Gel Pen Set,Stationery,1,149
+24/04/2023,Cookware Set,Home & Kitchen,1,3999
+24/04/2023,Water Bottle,Home & Kitchen,4,599
+24/04/2023,Gel Pen Set,Stationery,3,149
+24/04/2023,Dumbbell Set,Sports,4,2999
+24/04/2023,Study Desk,Furniture,2,8999
+24/04/2023,Desk Organizer,Stationery,2,499
+24/04/2023,Bluetooth Headphones,Electronics,4,2499
+24/04/2023,Dumbbell Set,Sports,3,2999
+25/04/2023,Gel Pen Set,Stationery,1,149
+25/04/2023,Smartphone Case,Electronics,1,399
+25/04/2023,Notebook Pack,Stationery,1,249
+25/04/2023,Smartphone Case,Electronics,4,399
+26/04/2023,Bluetooth Headphones,Electronics,1,2499
+26/04/2023,Smartphone Case,Electronics,2,399
+26/04/2023,Study Desk,Furniture,4,8999
+27/04/2023,Notebook Pack,Stationery,2,249
+27/04/2023,Power Bank,Electronics,4,1499
+27/04/2023,Bluetooth Headphones,Electronics,1,2499
+27/04/2023,Dumbbell Set,Sports,2,2999
+27/04/2023,Yoga Mat,Sports,3,899
+27/04/2023,Smartphone Case,Electronics,2,399
+28/04/2023,Gel Pen Set,Stationery,4,149
+28/04/2023,Coffee Mug,Home & Kitchen,2,349
+28/04/2023,Coffee Mug,Home & Kitchen,2,349
+28/04/2023,Yoga Mat,Sports,4,899
+28/04/2023,Bookshelf,Furniture,1,5499
+29/04/2023,Gel Pen Set,Stationery,3,149
+29/04/2023,Water Bottle,Home & Kitchen,1,599
+30/04/2023,Coffee Mug,Home & Kitchen,4,349
+30/04/2023,Water Bottle,Home & Kitchen,2,599
+30/04/2023,Water Bottle,Home & Kitchen,1,599
+30/04/2023,Office Chair,Furniture,1,6999
+30/04/2023,Office Chair,Furniture,3,6999
+01/05/2023,Gel Pen Set,Stationery,2,149
+01/05/2023,Coffee Mug,Home & Kitchen,1,349
+01/05/2023,Notebook Pack,Stationery,3,249
+01/05/2023,Notebook Pack,Stationery,4,249
+01/05/2023,Wireless Mouse,Electronics,2,799
+01/05/2023,Desk Organizer,Stationery,1,499
+01/05/2023,Notebook Pack,Stationery,1,249
+01/05/2023,Notebook Pack,Stationery,1,249
+01/05/2023,Notebook Pack,Stationery,2,249
+01/05/2023,Cookware Set,Home & Kitchen,2,3999
+01/05/2023,Notebook Pack,Stationery,1,249
+02/05/2023,Gel Pen Set,Stationery,1,149
+02/05/2023,Gel Pen Set,Stationery,3,149
+02/05/2023,Running Shoes,Sports,2,3499
+02/05/2023,Water Bottle,Home & Kitchen,3,599
+02/05/2023,Smartphone Case,Electronics,3,399
+02/05/2023,Smartphone Case,Electronics,4,399
+02/05/2023,Gel Pen Set,Stationery,2,149
+02/05/2023,Power Bank,Electronics,3,1499
+02/05/2023,Lunch Box,Home & Kitchen,3,699
+02/05/2023,Yoga Mat,Sports,2,899
+02/05/2023,Smartphone Case,Electronics,1,399
+02/05/2023,Smartphone Case,Electronics,4,399
+02/05/2023,Smartphone Case,Electronics,1,399
+03/05/2023,Smartphone Case,Electronics,1,399
+03/05/2023,Wireless Mouse,Electronics,1,799
+04/05/2023,Yoga Mat,Sports,1,899
+04/05/2023,Wireless Mouse,Electronics,2,799
+04/05/2023,Coffee Mug,Home & Kitchen,4,349
+04/05/2023,Desk Organizer,Stationery,1,499
+04/05/2023,Smartphone Case,Electronics,3,399
+04/05/2023,Lunch Box,Home & Kitchen,3,699
+04/05/2023,Gel Pen Set,Stationery,2,149
+04/05/2023,Gel Pen Set,Stationery,1,149
+04/05/2023,Desk Organizer,Stationery,1,499
+04/05/2023,Laptop Stand,Electronics,3,1199
+05/05/2023,Water Bottle,Home & Kitchen,4,599
+05/05/2023,Bluetooth Headphones,Electronics,1,2499
+05/05/2023,Wireless Mouse,Electronics,2,799
+05/05/2023,Wireless Mouse,Electronics,1,799
+05/05/2023,Wireless Mouse,Electronics,4,799
+05/05/2023,Smartphone Case,Electronics,4,399
+05/05/2023,Water Bottle,Home & Kitchen,2,599
+06/05/2023,Yoga Mat,Sports,3,899
+06/05/2023,Lunch Box,Home & Kitchen,4,699
+06/05/2023,Bluetooth Headphones,Electronics,2,2499
+06/05/2023,Smartphone Case,Electronics,2,399
+06/05/2023,Smartphone Case,Electronics,3,399
+06/05/2023,Laptop Stand,Electronics,2,1199
+06/05/2023,Smartphone Case,Electronics,1,399
+06/05/2023,Smartphone Case,Electronics,3,399
+06/05/2023,Notebook Pack,Stationery,3,249
+06/05/2023,Lunch Box,Home & Kitchen,2,699
+07/05/2023,Wireless Mouse,Electronics,1,799
+07/05/2023,Laptop Stand,Electronics,3,1199
+07/05/2023,Laptop Stand,Electronics,3,1199
+07/05/2023,Gel Pen Set,Stationery,1,149
+07/05/2023,Yoga Mat,Sports,3,899
+07/05/2023,Power Bank,Electronics,2,1499
+08/05/2023,Notebook Pack,Stationery,2,249
+08/05/2023,Smartphone Case,Electronics,4,399
+08/05/2023,Office Chair,Furniture,3,6999
+08/05/2023,Desk Organizer,Stationery,4,499
+09/05/2023,Notebook Pack,Stationery,2,249
+09/05/2023,Notebook Pack,Stationery,3,249
+09/05/2023,Desk Organizer,Stationery,4,499
+09/05/2023,Notebook Pack,Stationery,4,249
+09/05/2023,Gel Pen Set,Stationery,3,149
+09/05/2023,Gel Pen Set,Stationery,4,149
+09/05/2023,Power Bank,Electronics,4,1499
+10/05/2023,Wireless Mouse,Electronics,2,799
+10/05/2023,Office Chair,Furniture,4,6999
+10/05/2023,Gel Pen Set,Stationery,1,149
+10/05/2023,Power Bank,Electronics,3,1499
+10/05/2023,Notebook Pack,Stationery,4,249
+10/05/2023,Gel Pen Set,Stationery,1,149
+10/05/2023,Lunch Box,Home & Kitchen,2,699
+11/05/2023,Water Bottle,Home & Kitchen,3,599
+11/05/2023,Power Bank,Electronics,3,1499
+11/05/2023,Coffee Mug,Home & Kitchen,4,349
+12/05/2023,Yoga Mat,Sports,3,899
+12/05/2023,Lunch Box,Home & Kitchen,4,699
+12/05/2023,Gel Pen Set,Stationery,1,149
+12/05/2023,Smartphone Case,Electronics,3,399
+13/05/2023,Smartphone Case,Electronics,4,399
+13/05/2023,Yoga Mat,Sports,2,899
+13/05/2023,Laptop Stand,Electronics,3,1199
+13/05/2023,Dumbbell Set,Sports,1,2999
+13/05/2023,Coffee Mug,Home & Kitchen,1,349
+13/05/2023,Coffee Mug,Home & Kitchen,4,349
+14/05/2023,Yoga Mat,Sports,4,899
+14/05/2023,Cookware Set,Home & Kitchen,2,3999
+14/05/2023,Gel Pen Set,Stationery,2,149
+14/05/2023,Notebook Pack,Stationery,3,249
+14/05/2023,Notebook Pack,Stationery,1,249
+14/05/2023,Smartphone Case,Electronics,1,399
+14/05/2023,Water Bottle,Home & Kitchen,2,599
+15/05/2023,Lunch Box,Home & Kitchen,2,699
+15/05/2023,Laptop Stand,Electronics,4,1199
+15/05/2023,Bluetooth Headphones,Electronics,1,2499
+15/05/2023,Laptop Stand,Electronics,3,1199
+15/05/2023,Cookware Set,Home & Kitchen,2,3999
+16/05/2023,Power Bank,Electronics,1,1499
+16/05/2023,Gel Pen Set,Stationery,4,149
+16/05/2023,Yoga Mat,Sports,3,899
+16/05/2023,Gel Pen Set,Stationery,2,149
+16/05/2023,Power Bank,Electronics,2,1499
+16/05/2023,Bluetooth Headphones,Electronics,2,2499
+16/05/2023,Wireless Mouse,Electronics,3,799
+16/05/2023,Notebook Pack,Stationery,2,249
+17/05/2023,Smartphone Case,Electronics,1,399
+17/05/2023,Yoga Mat,Sports,3,899
+17/05/2023,Smartphone Case,Electronics,2,399
+17/05/2023,Wireless Mouse,Electronics,4,799
+18/05/2023,Gel Pen Set,Stationery,2,149
+18/05/2023,Office Chair,Furniture,1,6999
+18/05/2023,Wireless Mouse,Electronics,4,799
+18/05/2023,Power Bank,Electronics,3,1499
+18/05/2023,Water Bottle,Home & Kitchen,1,599
+18/05/2023,Water Bottle,Home & Kitchen,3,599
+18/05/2023,Laptop Stand,Electronics,3,1199
+19/05/2023,Power Bank,Electronics,1,1499
+19/05/2023,Gel Pen Set,Stationery,1,149
+19/05/2023,Notebook Pack,Stationery,3,249
+19/05/2023,Water Bottle,Home & Kitchen,4,599
+19/05/2023,Power Bank,Electronics,2,1499
+20/05/2023,Power Bank,Electronics,2,1499
+20/05/2023,Gel Pen Set,Stationery,4,149
+20/05/2023,Laptop Stand,Electronics,2,1199
+20/05/2023,Smartphone Case,Electronics,1,399
+20/05/2023,Notebook Pack,Stationery,4,249
+20/05/2023,Cookware Set,Home & Kitchen,2,3999
+20/05/2023,Smartphone Case,Electronics,3,399
+20/05/2023,Smartphone Case,Electronics,2,399
+20/05/2023,Notebook Pack,Stationery,3,249
+21/05/2023,Yoga Mat,Sports,1,899
+21/05/2023,Cookware Set,Home & Kitchen,3,3999
+21/05/2023,Bluetooth Headphones,Electronics,1,2499
+21/05/2023,Dumbbell Set,Sports,2,2999
+21/05/2023,Power Bank,Electronics,2,1499
+21/05/2023,Power Bank,Electronics,2,1499
+21/05/2023,Water Bottle,Home & Kitchen,4,599
+22/05/2023,Lunch Box,Home & Kitchen,2,699
+22/05/2023,Lunch Box,Home & Kitchen,3,699
+22/05/2023,Wireless Mouse,Electronics,1,799
+22/05/2023,Bookshelf,Furniture,2,5499
+22/05/2023,Power Bank,Electronics,4,1499
+23/05/2023,Smartphone Case,Electronics,2,399
+23/05/2023,Wireless Mouse,Electronics,3,799
+23/05/2023,Power Bank,Electronics,2,1499
+23/05/2023,Gel Pen Set,Stationery,4,149
+23/05/2023,Desk Organizer,Stationery,3,499
+23/05/2023,Smartphone Case,Electronics,4,399
+25/05/2023,Notebook Pack,Stationery,3,249
+25/05/2023,Yoga Mat,Sports,2,899
+25/05/2023,Gel Pen Set,Stationery,1,149
+25/05/2023,Lunch Box,Home & Kitchen,3,699
+25/05/2023,Coffee Mug,Home & Kitchen,1,349
+25/05/2023,Gel Pen Set,Stationery,3,149
+25/05/2023,Water Bottle,Home & Kitchen,3,599
+25/05/2023,Desk Organizer,Stationery,2,499
+26/05/2023,Coffee Mug,Home & Kitchen,1,349
+26/05/2023,Notebook Pack,Stationery,2,249
+26/05/2023,Desk Organizer,Stationery,1,499
+26/05/2023,Notebook Pack,Stationery,2,249
+26/05/2023,Smartphone Case,Electronics,2,399
+26/05/2023,Gel Pen Set,Stationery,4,149
+26/05/2023,Smartphone Case,Electronics,3,399
+27/05/2023,Notebook Pack,Stationery,2,249
+27/05/2023,Desk Organizer,Stationery,3,499
+27/05/2023,Running Shoes,Sports,4,3499
+27/05/2023,Coffee Mug,Home & Kitchen,1,349
+27/05/2023,Notebook Pack,Stationery,1,249
+27/05/2023,Gel Pen Set,Stationery,2,149
+28/05/2023,Smartphone Case,Electronics,3,399
+28/05/2023,Lunch Box,Home & Kitchen,1,699
+28/05/2023,Notebook Pack,Stationery,3,249
+28/05/2023,Notebook Pack,Stationery,2,249
+28/05/2023,Gel Pen Set,Stationery,1,149
+28/05/2023,Yoga Mat,Sports,1,899
+28/05/2023,Desk Organizer,Stationery,1,499
+29/05/2023,Study Desk,Furniture,3,8999
+29/05/2023,Notebook Pack,Stationery,1,249
+29/05/2023,Wireless Mouse,Electronics,1,799
+29/05/2023,Coffee Mug,Home & Kitchen,3,349
+29/05/2023,Notebook Pack,Stationery,3,249
+29/05/2023,Gel Pen Set,Stationery,2,149
+29/05/2023,Wireless Mouse,Electronics,3,799
+29/05/2023,Bluetooth Headphones,Electronics,3,2499
+29/05/2023,Bookshelf,Furniture,2,5499
+29/05/2023,Smartphone Case,Electronics,4,399
+29/05/2023,Wireless Mouse,Electronics,1,799
+30/05/2023,Wireless Mouse,Electronics,3,799
+31/05/2023,Coffee Mug,Home & Kitchen,1,349
+31/05/2023,Water Bottle,Home & Kitchen,3,599
+31/05/2023,Yoga Mat,Sports,4,899
+31/05/2023,Notebook Pack,Stationery,4,249
+31/05/2023,Power Bank,Electronics,4,1499
+31/05/2023,Power Bank,Electronics,1,1499
+31/05/2023,Bluetooth Headphones,Electronics,1,2499
+31/05/2023,Bluetooth Headphones,Electronics,3,2499
+01/06/2023,Notebook Pack,Stationery,4,249
+01/06/2023,Notebook Pack,Stationery,4,249
+01/06/2023,Yoga Mat,Sports,1,899
+01/06/2023,Water Bottle,Home & Kitchen,3,599
+01/06/2023,Lunch Box,Home & Kitchen,3,699
+01/06/2023,Cookware Set,Home & Kitchen,1,3999
+02/06/2023,Study Desk,Furniture,2,8999
+02/06/2023,Wireless Mouse,Electronics,2,799
+02/06/2023,Laptop Stand,Electronics,1,1199
+02/06/2023,Wireless Mouse,Electronics,3,799
+02/06/2023,Office Chair,Furniture,1,6999
+02/06/2023,Power Bank,Electronics,2,1499
+02/06/2023,Yoga Mat,Sports,2,899
+02/06/2023,Lunch Box,Home & Kitchen,3,699
+02/06/2023,Notebook Pack,Stationery,4,249
+02/06/2023,Water Bottle,Home & Kitchen,1,599
+02/06/2023,Gel Pen Set,Stationery,1,149
+02/06/2023,Yoga Mat,Sports,1,899
+03/06/2023,Smartphone Case,Electronics,4,399
+03/06/2023,Laptop Stand,Electronics,2,1199
+03/06/2023,Notebook Pack,Stationery,1,249
+03/06/2023,Lunch Box,Home & Kitchen,1,699
+03/06/2023,Power Bank,Electronics,3,1499
+03/06/2023,Lunch Box,Home & Kitchen,1,699
+03/06/2023,Cookware Set,Home & Kitchen,4,3999
+03/06/2023,Notebook Pack,Stationery,3,249
+03/06/2023,Lunch Box,Home & Kitchen,3,699
+03/06/2023,Lunch Box,Home & Kitchen,3,699
+03/06/2023,Gel Pen Set,Stationery,1,149
+04/06/2023,Coffee Mug,Home & Kitchen,4,349
+04/06/2023,Study Desk,Furniture,1,8999
+04/06/2023,Coffee Mug,Home & Kitchen,1,349
+04/06/2023,Gel Pen Set,Stationery,4,149
+04/06/2023,Coffee Mug,Home & Kitchen,1,349
+05/06/2023,Yoga Mat,Sports,4,899
+05/06/2023,Bluetooth Headphones,Electronics,1,2499
+05/06/2023,Smartphone Case,Electronics,3,399
+05/06/2023,Coffee Mug,Home & Kitchen,1,349
+05/06/2023,Smartphone Case,Electronics,1,399
+05/06/2023,Wireless Mouse,Electronics,2,799
+05/06/2023,Smartphone Case,Electronics,1,399
+05/06/2023,Wireless Mouse,Electronics,3,799
+06/06/2023,Dumbbell Set,Sports,2,2999
+06/06/2023,Notebook Pack,Stationery,3,249
+06/06/2023,Notebook Pack,Stationery,1,249
+06/06/2023,Gel Pen Set,Stationery,3,149
+07/06/2023,Study Desk,Furniture,2,8999
+07/06/2023,Laptop Stand,Electronics,4,1199
+07/06/2023,Power Bank,Electronics,2,1499
+07/06/2023,Study Desk,Furniture,4,8999
+08/06/2023,Laptop Stand,Electronics,1,1199
+08/06/2023,Gel Pen Set,Stationery,3,149
+08/06/2023,Water Bottle,Home & Kitchen,2,599
+08/06/2023,Wireless Mouse,Electronics,2,799
+09/06/2023,Power Bank,Electronics,4,1499
+09/06/2023,Smartphone Case,Electronics,3,399
+09/06/2023,Lunch Box,Home & Kitchen,2,699
+09/06/2023,Gel Pen Set,Stationery,4,149
+09/06/2023,Water Bottle,Home & Kitchen,3,599
+09/06/2023,Gel Pen Set,Stationery,3,149
+09/06/2023,Office Chair,Furniture,4,6999
+10/06/2023,Notebook Pack,Stationery,3,249
+10/06/2023,Smartphone Case,Electronics,4,399
+10/06/2023,Wireless Mouse,Electronics,4,799
+10/06/2023,Smartphone Case,Electronics,4,399
+10/06/2023,Water Bottle,Home & Kitchen,2,599
+10/06/2023,Gel Pen Set,Stationery,1,149
+10/06/2023,Notebook Pack,Stationery,1,249
+10/06/2023,Desk Organizer,Stationery,2,499
+10/06/2023,Coffee Mug,Home & Kitchen,3,349
+10/06/2023,Gel Pen Set,Stationery,2,149
+10/06/2023,Desk Organizer,Stationery,1,499
+11/06/2023,Gel Pen Set,Stationery,1,149
+11/06/2023,Notebook Pack,Stationery,4,249
+11/06/2023,Smartphone Case,Electronics,4,399
+11/06/2023,Bookshelf,Furniture,4,5499
+11/06/2023,Gel Pen Set,Stationery,4,149
+11/06/2023,Wireless Mouse,Electronics,2,799
+11/06/2023,Desk Organizer,Stationery,4,499
+12/06/2023,Water Bottle,Home & Kitchen,4,599
+12/06/2023,Gel Pen Set,Stationery,2,149
+12/06/2023,Laptop Stand,Electronics,1,1199
+12/06/2023,Smartphone Case,Electronics,4,399
+12/06/2023,Yoga Mat,Sports,4,899
+12/06/2023,Desk Organizer,Stationery,4,499
+12/06/2023,Wireless Mouse,Electronics,4,799
+12/06/2023,Yoga Mat,Sports,1,899
+12/06/2023,Lunch Box,Home & Kitchen,2,699
+12/06/2023,Dumbbell Set,Sports,1,2999
+13/06/2023,Power Bank,Electronics,3,1499
+13/06/2023,Desk Organizer,Stationery,2,499
+13/06/2023,Running Shoes,Sports,1,3499
+13/06/2023,Power Bank,Electronics,4,1499
+13/06/2023,Water Bottle,Home & Kitchen,3,599
+13/06/2023,Bluetooth Headphones,Electronics,2,2499
+13/06/2023,Yoga Mat,Sports,4,899
+14/06/2023,Gel Pen Set,Stationery,2,149
+14/06/2023,Smartphone Case,Electronics,2,399
+14/06/2023,Gel Pen Set,Stationery,4,149
+14/06/2023,Coffee Mug,Home & Kitchen,3,349
+14/06/2023,Bluetooth Headphones,Electronics,4,2499
+14/06/2023,Gel Pen Set,Stationery,3,149
+14/06/2023,Notebook Pack,Stationery,3,249
+14/06/2023,Water Bottle,Home & Kitchen,4,599
+14/06/2023,Smartphone Case,Electronics,2,399
+14/06/2023,Wireless Mouse,Electronics,4,799
+14/06/2023,Laptop Stand,Electronics,4,1199
+14/06/2023,Gel Pen Set,Stationery,3,149
+14/06/2023,Gel Pen Set,Stationery,2,149
+15/06/2023,Water Bottle,Home & Kitchen,3,599
+15/06/2023,Coffee Mug,Home & Kitchen,3,349
+15/06/2023,Gel Pen Set,Stationery,2,149
+15/06/2023,Coffee Mug,Home & Kitchen,1,349
+15/06/2023,Smartphone Case,Electronics,1,399
+15/06/2023,Coffee Mug,Home & Kitchen,1,349
+15/06/2023,Bluetooth Headphones,Electronics,4,2499
+15/06/2023,Bluetooth Headphones,Electronics,2,2499
+15/06/2023,Laptop Stand,Electronics,3,1199
+15/06/2023,Desk Organizer,Stationery,4,499
+16/06/2023,Gel Pen Set,Stationery,2,149
+16/06/2023,Gel Pen Set,Stationery,3,149
+16/06/2023,Wireless Mouse,Electronics,2,799
+16/06/2023,Running Shoes,Sports,1,3499
+17/06/2023,Water Bottle,Home & Kitchen,2,599
+17/06/2023,Laptop Stand,Electronics,2,1199
+17/06/2023,Water Bottle,Home & Kitchen,3,599
+17/06/2023,Wireless Mouse,Electronics,3,799
+17/06/2023,Gel Pen Set,Stationery,2,149
+17/06/2023,Wireless Mouse,Electronics,2,799
+17/06/2023,Desk Organizer,Stationery,4,499
+18/06/2023,Bluetooth Headphones,Electronics,3,2499
+18/06/2023,Coffee Mug,Home & Kitchen,4,349
+18/06/2023,Office Chair,Furniture,3,6999
+18/06/2023,Notebook Pack,Stationery,3,249
+18/06/2023,Dumbbell Set,Sports,2,2999
+18/06/2023,Smartphone Case,Electronics,2,399
+19/06/2023,Wireless Mouse,Electronics,1,799
+19/06/2023,Wireless Mouse,Electronics,1,799
+19/06/2023,Lunch Box,Home & Kitchen,2,699
+19/06/2023,Lunch Box,Home & Kitchen,3,699
+19/06/2023,Smartphone Case,Electronics,4,399
+19/06/2023,Bluetooth Headphones,Electronics,3,2499
+19/06/2023,Smartphone Case,Electronics,4,399
+19/06/2023,Coffee Mug,Home & Kitchen,1,349
+19/06/2023,Coffee Mug,Home & Kitchen,4,349
+19/06/2023,Bluetooth Headphones,Electronics,2,2499
+20/06/2023,Coffee Mug,Home & Kitchen,3,349
+20/06/2023,Coffee Mug,Home & Kitchen,1,349
+20/06/2023,Smartphone Case,Electronics,4,399
+20/06/2023,Bluetooth Headphones,Electronics,2,2499
+21/06/2023,Coffee Mug,Home & Kitchen,3,349
+21/06/2023,Running Shoes,Sports,3,3499
+21/06/2023,Bluetooth Headphones,Electronics,3,2499
+22/06/2023,Water Bottle,Home & Kitchen,1,599
+22/06/2023,Dumbbell Set,Sports,3,2999
+22/06/2023,Wireless Mouse,Electronics,4,799
+22/06/2023,Desk Organizer,Stationery,2,499
+22/06/2023,Gel Pen Set,Stationery,1,149
+22/06/2023,Smartphone Case,Electronics,4,399
+23/06/2023,Water Bottle,Home & Kitchen,4,599
+23/06/2023,Notebook Pack,Stationery,1,249
+23/06/2023,Desk Organizer,Stationery,2,499
+25/06/2023,Laptop Stand,Electronics,2,1199
+25/06/2023,Wireless Mouse,Electronics,2,799
+25/06/2023,Water Bottle,Home & Kitchen,3,599
+25/06/2023,Smartphone Case,Electronics,3,399
+25/06/2023,Notebook Pack,Stationery,2,249
+25/06/2023,Notebook Pack,Stationery,3,249
+25/06/2023,Notebook Pack,Stationery,4,249
+25/06/2023,Desk Organizer,Stationery,3,499
+25/06/2023,Notebook Pack,Stationery,1,249
+25/06/2023,Notebook Pack,Stationery,1,249
+25/06/2023,Smartphone Case,Electronics,3,399
+25/06/2023,Gel Pen Set,Stationery,2,149
+25/06/2023,Smartphone Case,Electronics,3,399
+26/06/2023,Notebook Pack,Stationery,1,249
+26/06/2023,Coffee Mug,Home & Kitchen,2,349
+26/06/2023,Study Desk,Furniture,4,8999
+26/06/2023,Smartphone Case,Electronics,4,399
+27/06/2023,Desk Organizer,Stationery,1,499
+27/06/2023,Wireless Mouse,Electronics,3,799
+27/06/2023,Wireless Mouse,Electronics,2,799
+27/06/2023,Smartphone Case,Electronics,3,399
+27/06/2023,Lunch Box,Home & Kitchen,3,699
+28/06/2023,Desk Organizer,Stationery,4,499
+28/06/2023,Coffee Mug,Home & Kitchen,2,349
+28/06/2023,Cookware Set,Home & Kitchen,3,3999
+28/06/2023,Gel Pen Set,Stationery,3,149
+28/06/2023,Gel Pen Set,Stationery,4,149
+28/06/2023,Dumbbell Set,Sports,2,2999
+28/06/2023,Study Desk,Furniture,1,8999
+28/06/2023,Cookware Set,Home & Kitchen,2,3999
+28/06/2023,Smartphone Case,Electronics,1,399
+28/06/2023,Water Bottle,Home & Kitchen,3,599
+28/06/2023,Study Desk,Furniture,4,8999
+28/06/2023,Dumbbell Set,Sports,2,2999
+28/06/2023,Yoga Mat,Sports,1,899
+28/06/2023,Notebook Pack,Stationery,3,249
+28/06/2023,Office Chair,Furniture,2,6999
+29/06/2023,Lunch Box,Home & Kitchen,3,699
+29/06/2023,Office Chair,Furniture,1,6999
+29/06/2023,Bluetooth Headphones,Electronics,1,2499
+29/06/2023,Laptop Stand,Electronics,1,1199
+29/06/2023,Gel Pen Set,Stationery,1,149
+29/06/2023,Laptop Stand,Electronics,3,1199
+30/06/2023,Smartphone Case,Electronics,4,399
+30/06/2023,Water Bottle,Home & Kitchen,3,599
+01/07/2023,Notebook Pack,Stationery,1,249
+01/07/2023,Smartphone Case,Electronics,4,399
+01/07/2023,Bluetooth Headphones,Electronics,3,2499
+01/07/2023,Office Chair,Furniture,3,6999
+01/07/2023,Bluetooth Headphones,Electronics,4,2499
+01/07/2023,Notebook Pack,Stationery,3,249
+01/07/2023,Power Bank,Electronics,2,1499
+01/07/2023,Notebook Pack,Stationery,1,249
+01/07/2023,Coffee Mug,Home & Kitchen,1,349
+02/07/2023,Power Bank,Electronics,2,1499
+02/07/2023,Water Bottle,Home & Kitchen,1,599
+02/07/2023,Cookware Set,Home & Kitchen,4,3999
+02/07/2023,Running Shoes,Sports,3,3499
+02/07/2023,Bookshelf,Furniture,1,5499
+02/07/2023,Coffee Mug,Home & Kitchen,4,349
+02/07/2023,Coffee Mug,Home & Kitchen,1,349
+02/07/2023,Running Shoes,Sports,1,3499
+03/07/2023,Wireless Mouse,Electronics,2,799
+03/07/2023,Lunch Box,Home & Kitchen,1,699
+03/07/2023,Running Shoes,Sports,3,3499
+03/07/2023,Wireless Mouse,Electronics,1,799
+03/07/2023,Water Bottle,Home & Kitchen,4,599
+04/07/2023,Lunch Box,Home & Kitchen,2,699
+04/07/2023,Gel Pen Set,Stationery,4,149
+04/07/2023,Water Bottle,Home & Kitchen,4,599
+05/07/2023,Bluetooth Headphones,Electronics,3,2499
+05/07/2023,Smartphone Case,Electronics,4,399
+06/07/2023,Lunch Box,Home & Kitchen,1,699
+06/07/2023,Coffee Mug,Home & Kitchen,1,349
+06/07/2023,Lunch Box,Home & Kitchen,2,699
+06/07/2023,Desk Organizer,Stationery,2,499
+06/07/2023,Wireless Mouse,Electronics,4,799
+06/07/2023,Study Desk,Furniture,2,8999
+06/07/2023,Power Bank,Electronics,2,1499
+06/07/2023,Water Bottle,Home & Kitchen,2,599
+06/07/2023,Wireless Mouse,Electronics,1,799
+06/07/2023,Wireless Mouse,Electronics,1,799
+06/07/2023,Coffee Mug,Home & Kitchen,2,349
+07/07/2023,Water Bottle,Home & Kitchen,2,599
+07/07/2023,Cookware Set,Home & Kitchen,2,3999
+07/07/2023,Bookshelf,Furniture,1,5499
+07/07/2023,Wireless Mouse,Electronics,2,799
+07/07/2023,Office Chair,Furniture,1,6999
+07/07/2023,Coffee Mug,Home & Kitchen,4,349
+07/07/2023,Water Bottle,Home & Kitchen,4,599
+08/07/2023,Cookware Set,Home & Kitchen,4,3999
+08/07/2023,Wireless Mouse,Electronics,4,799
+08/07/2023,Water Bottle,Home & Kitchen,1,599
+08/07/2023,Bluetooth Headphones,Electronics,2,2499
+08/07/2023,Cookware Set,Home & Kitchen,4,3999
+08/07/2023,Gel Pen Set,Stationery,2,149
+08/07/2023,Cookware Set,Home & Kitchen,2,3999
+09/07/2023,Power Bank,Electronics,1,1499
+09/07/2023,Bookshelf,Furniture,2,5499
+09/07/2023,Notebook Pack,Stationery,2,249
+09/07/2023,Notebook Pack,Stationery,4,249
+09/07/2023,Lunch Box,Home & Kitchen,3,699
+09/07/2023,Wireless Mouse,Electronics,4,799
+09/07/2023,Water Bottle,Home & Kitchen,3,599
+09/07/2023,Notebook Pack,Stationery,2,249
+09/07/2023,Coffee Mug,Home & Kitchen,1,349
+09/07/2023,Gel Pen Set,Stationery,3,149
+10/07/2023,Notebook Pack,Stationery,4,249
+10/07/2023,Smartphone Case,Electronics,1,399
+10/07/2023,Desk Organizer,Stationery,3,499
+10/07/2023,Water Bottle,Home & Kitchen,2,599
+10/07/2023,Office Chair,Furniture,4,6999
+10/07/2023,Smartphone Case,Electronics,1,399
+10/07/2023,Lunch Box,Home & Kitchen,1,699
+10/07/2023,Notebook Pack,Stationery,2,249
+10/07/2023,Wireless Mouse,Electronics,2,799
+11/07/2023,Bluetooth Headphones,Electronics,3,2499
+11/07/2023,Coffee Mug,Home & Kitchen,1,349
+11/07/2023,Gel Pen Set,Stationery,3,149
+11/07/2023,Wireless Mouse,Electronics,1,799
+11/07/2023,Yoga Mat,Sports,3,899
+12/07/2023,Desk Organizer,Stationery,3,499
+12/07/2023,Office Chair,Furniture,1,6999
+12/07/2023,Bluetooth Headphones,Electronics,4,2499
+12/07/2023,Office Chair,Furniture,3,6999
+12/07/2023,Office Chair,Furniture,3,6999
+12/07/2023,Desk Organizer,Stationery,3,499
+12/07/2023,Notebook Pack,Stationery,3,249
+12/07/2023,Desk Organizer,Stationery,2,499
+12/07/2023,Notebook Pack,Stationery,3,249
+13/07/2023,Gel Pen Set,Stationery,3,149
+13/07/2023,Power Bank,Electronics,3,1499
+13/07/2023,Gel Pen Set,Stationery,3,149
+13/07/2023,Yoga Mat,Sports,2,899
+13/07/2023,Gel Pen Set,Stationery,2,149
+13/07/2023,Laptop Stand,Electronics,2,1199
+13/07/2023,Water Bottle,Home & Kitchen,2,599
+13/07/2023,Bookshelf,Furniture,4,5499
+13/07/2023,Water Bottle,Home & Kitchen,3,599
+13/07/2023,Gel Pen Set,Stationery,3,149
+13/07/2023,Wireless Mouse,Electronics,3,799
+14/07/2023,Coffee Mug,Home & Kitchen,4,349
+14/07/2023,Smartphone Case,Electronics,3,399
+14/07/2023,Lunch Box,Home & Kitchen,1,699
+14/07/2023,Wireless Mouse,Electronics,4,799
+14/07/2023,Wireless Mouse,Electronics,3,799
+14/07/2023,Bookshelf,Furniture,3,5499
+14/07/2023,Running Shoes,Sports,1,3499
+14/07/2023,Gel Pen Set,Stationery,1,149
+14/07/2023,Desk Organizer,Stationery,1,499
+14/07/2023,Coffee Mug,Home & Kitchen,4,349
+15/07/2023,Bluetooth Headphones,Electronics,1,2499
+15/07/2023,Gel Pen Set,Stationery,2,149
+15/07/2023,Running Shoes,Sports,3,3499
+16/07/2023,Cookware Set,Home & Kitchen,1,3999
+16/07/2023,Bluetooth Headphones,Electronics,1,2499
+17/07/2023,Smartphone Case,Electronics,2,399
+17/07/2023,Coffee Mug,Home & Kitchen,4,349
+17/07/2023,Bluetooth Headphones,Electronics,1,2499
+17/07/2023,Laptop Stand,Electronics,3,1199
+18/07/2023,Coffee Mug,Home & Kitchen,2,349
+18/07/2023,Smartphone Case,Electronics,4,399
+18/07/2023,Power Bank,Electronics,3,1499
+18/07/2023,Wireless Mouse,Electronics,4,799
+18/07/2023,Bluetooth Headphones,Electronics,4,2499
+18/07/2023,Smartphone Case,Electronics,2,399
+18/07/2023,Power Bank,Electronics,2,1499
+19/07/2023,Lunch Box,Home & Kitchen,4,699
+19/07/2023,Notebook Pack,Stationery,2,249
+19/07/2023,Coffee Mug,Home & Kitchen,2,349
+19/07/2023,Smartphone Case,Electronics,1,399
+19/07/2023,Wireless Mouse,Electronics,1,799
+19/07/2023,Yoga Mat,Sports,4,899
+19/07/2023,Power Bank,Electronics,1,1499
+19/07/2023,Dumbbell Set,Sports,3,2999
+19/07/2023,Office Chair,Furniture,3,6999
+19/07/2023,Gel Pen Set,Stationery,1,149
+19/07/2023,Water Bottle,Home & Kitchen,4,599
+20/07/2023,Notebook Pack,Stationery,2,249
+20/07/2023,Yoga Mat,Sports,4,899
+20/07/2023,Office Chair,Furniture,2,6999
+20/07/2023,Gel Pen Set,Stationery,2,149
+21/07/2023,Water Bottle,Home & Kitchen,2,599
+21/07/2023,Bookshelf,Furniture,1,5499
+21/07/2023,Gel Pen Set,Stationery,4,149
+21/07/2023,Bookshelf,Furniture,3,5499
+21/07/2023,Wireless Mouse,Electronics,4,799
+21/07/2023,Gel Pen Set,Stationery,1,149
+21/07/2023,Gel Pen Set,Stationery,3,149
+21/07/2023,Water Bottle,Home & Kitchen,4,599
+21/07/2023,Desk Organizer,Stationery,4,499
+21/07/2023,Smartphone Case,Electronics,4,399
+21/07/2023,Office Chair,Furniture,4,6999
+22/07/2023,Smartphone Case,Electronics,4,399
+22/07/2023,Office Chair,Furniture,1,6999
+22/07/2023,Yoga Mat,Sports,2,899
+22/07/2023,Power Bank,Electronics,1,1499
+22/07/2023,Lunch Box,Home & Kitchen,1,699
+22/07/2023,Gel Pen Set,Stationery,1,149
+22/07/2023,Desk Organizer,Stationery,2,499
+23/07/2023,Smartphone Case,Electronics,2,399
+23/07/2023,Notebook Pack,Stationery,3,249
+23/07/2023,Notebook Pack,Stationery,1,249
+23/07/2023,Bluetooth Headphones,Electronics,1,2499
+23/07/2023,Running Shoes,Sports,2,3499
+23/07/2023,Bluetooth Headphones,Electronics,3,2499
+23/07/2023,Wireless Mouse,Electronics,2,799
+23/07/2023,Notebook Pack,Stationery,2,249
+23/07/2023,Wireless Mouse,Electronics,3,799
+23/07/2023,Laptop Stand,Electronics,1,1199
+23/07/2023,Yoga Mat,Sports,2,899
+24/07/2023,Bluetooth Headphones,Electronics,4,2499
+24/07/2023,Lunch Box,Home & Kitchen,2,699
+24/07/2023,Wireless Mouse,Electronics,1,799
+24/07/2023,Dumbbell Set,Sports,2,2999
+24/07/2023,Coffee Mug,Home & Kitchen,3,349
+24/07/2023,Coffee Mug,Home & Kitchen,4,349
+24/07/2023,Wireless Mouse,Electronics,2,799
+24/07/2023,Smartphone Case,Electronics,4,399
+24/07/2023,Lunch Box,Home & Kitchen,2,699
+24/07/2023,Gel Pen Set,Stationery,4,149
+25/07/2023,Smartphone Case,Electronics,3,399
+25/07/2023,Water Bottle,Home & Kitchen,4,599
+25/07/2023,Study Desk,Furniture,1,8999
+25/07/2023,Gel Pen Set,Stationery,4,149
+25/07/2023,Gel Pen Set,Stationery,1,149
+25/07/2023,Bluetooth Headphones,Electronics,1,2499
+25/07/2023,Desk Organizer,Stationery,2,499
+26/07/2023,Bluetooth Headphones,Electronics,4,2499
+26/07/2023,Yoga Mat,Sports,1,899
+26/07/2023,Notebook Pack,Stationery,3,249
+26/07/2023,Smartphone Case,Electronics,4,399
+26/07/2023,Dumbbell Set,Sports,2,2999
+26/07/2023,Lunch Box,Home & Kitchen,3,699
+26/07/2023,Smartphone Case,Electronics,1,399
+26/07/2023,Gel Pen Set,Stationery,3,149
+27/07/2023,Smartphone Case,Electronics,3,399
+27/07/2023,Cookware Set,Home & Kitchen,2,3999
+27/07/2023,Power Bank,Electronics,3,1499
+27/07/2023,Bluetooth Headphones,Electronics,1,2499
+27/07/2023,Office Chair,Furniture,3,6999
+27/07/2023,Wireless Mouse,Electronics,3,799
+27/07/2023,Gel Pen Set,Stationery,3,149
+27/07/2023,Water Bottle,Home & Kitchen,2,599
+28/07/2023,Laptop Stand,Electronics,3,1199
+28/07/2023,Laptop Stand,Electronics,4,1199
+28/07/2023,Cookware Set,Home & Kitchen,4,3999
+28/07/2023,Cookware Set,Home & Kitchen,3,3999
+28/07/2023,Cookware Set,Home & Kitchen,2,3999
+29/07/2023,Yoga Mat,Sports,1,899
+29/07/2023,Notebook Pack,Stationery,2,249
+29/07/2023,Gel Pen Set,Stationery,2,149
+29/07/2023,Coffee Mug,Home & Kitchen,1,349
+29/07/2023,Water Bottle,Home & Kitchen,2,599
+29/07/2023,Office Chair,Furniture,4,6999
+29/07/2023,Cookware Set,Home & Kitchen,3,3999
+29/07/2023,Wireless Mouse,Electronics,3,799
+29/07/2023,Bluetooth Headphones,Electronics,3,2499
+29/07/2023,Bookshelf,Furniture,4,5499
+29/07/2023,Smartphone Case,Electronics,3,399
+30/07/2023,Smartphone Case,Electronics,2,399
+30/07/2023,Lunch Box,Home & Kitchen,3,699
+30/07/2023,Wireless Mouse,Electronics,3,799
+30/07/2023,Notebook Pack,Stationery,1,249
+30/07/2023,Gel Pen Set,Stationery,2,149
+30/07/2023,Wireless Mouse,Electronics,3,799
+30/07/2023,Gel Pen Set,Stationery,3,149
+30/07/2023,Running Shoes,Sports,3,3499
+30/07/2023,Lunch Box,Home & Kitchen,2,699
+30/07/2023,Wireless Mouse,Electronics,2,799
+30/07/2023,Bookshelf,Furniture,1,5499
+30/07/2023,Smartphone Case,Electronics,1,399
+30/07/2023,Dumbbell Set,Sports,2,2999
+31/07/2023,Lunch Box,Home & Kitchen,4,699
+31/07/2023,Notebook Pack,Stationery,2,249
+31/07/2023,Power Bank,Electronics,4,1499
+31/07/2023,Desk Organizer,Stationery,1,499
+31/07/2023,Notebook Pack,Stationery,4,249
+31/07/2023,Notebook Pack,Stationery,2,249
+01/08/2023,Bluetooth Headphones,Electronics,1,2499
+01/08/2023,Coffee Mug,Home & Kitchen,2,349
+01/08/2023,Power Bank,Electronics,2,1499
+01/08/2023,Wireless Mouse,Electronics,4,799
+01/08/2023,Power Bank,Electronics,4,1499
+01/08/2023,Bluetooth Headphones,Electronics,3,2499
+01/08/2023,Desk Organizer,Stationery,1,499
+01/08/2023,Bluetooth Headphones,Electronics,1,2499
+02/08/2023,Desk Organizer,Stationery,3,499
+02/08/2023,Gel Pen Set,Stationery,1,149
+02/08/2023,Power Bank,Electronics,4,1499
+02/08/2023,Water Bottle,Home & Kitchen,1,599
+02/08/2023,Dumbbell Set,Sports,4,2999
+02/08/2023,Water Bottle,Home & Kitchen,1,599
+02/08/2023,Laptop Stand,Electronics,2,1199
+02/08/2023,Running Shoes,Sports,3,3499
+03/08/2023,Power Bank,Electronics,4,1499
+03/08/2023,Water Bottle,Home & Kitchen,3,599
+03/08/2023,Gel Pen Set,Stationery,1,149
+03/08/2023,Water Bottle,Home & Kitchen,3,599
+03/08/2023,Cookware Set,Home & Kitchen,3,3999
+03/08/2023,Power Bank,Electronics,2,1499
+03/08/2023,Power Bank,Electronics,1,1499
+03/08/2023,Coffee Mug,Home & Kitchen,4,349
+03/08/2023,Power Bank,Electronics,4,1499
+03/08/2023,Smartphone Case,Electronics,4,399
+03/08/2023,Water Bottle,Home & Kitchen,4,599
+04/08/2023,Coffee Mug,Home & Kitchen,1,349
+04/08/2023,Wireless Mouse,Electronics,3,799
+04/08/2023,Dumbbell Set,Sports,2,2999
+04/08/2023,Smartphone Case,Electronics,2,399
+04/08/2023,Cookware Set,Home & Kitchen,3,3999
+04/08/2023,Dumbbell Set,Sports,4,2999
+04/08/2023,Smartphone Case,Electronics,1,399
+04/08/2023,Cookware Set,Home & Kitchen,2,3999
+05/08/2023,Power Bank,Electronics,3,1499
+05/08/2023,Desk Organizer,Stationery,1,499
+05/08/2023,Water Bottle,Home & Kitchen,2,599
+05/08/2023,Bluetooth Headphones,Electronics,3,2499
+05/08/2023,Smartphone Case,Electronics,3,399
+05/08/2023,Water Bottle,Home & Kitchen,1,599
+05/08/2023,Yoga Mat,Sports,4,899
+05/08/2023,Coffee Mug,Home & Kitchen,4,349
+06/08/2023,Yoga Mat,Sports,4,899
+06/08/2023,Gel Pen Set,Stationery,1,149
+06/08/2023,Dumbbell Set,Sports,2,2999
+07/08/2023,Power Bank,Electronics,4,1499
+07/08/2023,Coffee Mug,Home & Kitchen,1,349
+07/08/2023,Lunch Box,Home & Kitchen,1,699
+07/08/2023,Coffee Mug,Home & Kitchen,4,349
+07/08/2023,Dumbbell Set,Sports,1,2999
+07/08/2023,Gel Pen Set,Stationery,3,149
+07/08/2023,Power Bank,Electronics,1,1499
+07/08/2023,Office Chair,Furniture,2,6999
+07/08/2023,Running Shoes,Sports,3,3499
+07/08/2023,Office Chair,Furniture,2,6999
+07/08/2023,Power Bank,Electronics,3,1499
+07/08/2023,Gel Pen Set,Stationery,4,149
+08/08/2023,Notebook Pack,Stationery,4,249
+08/08/2023,Dumbbell Set,Sports,2,2999
+08/08/2023,Wireless Mouse,Electronics,3,799
+08/08/2023,Bluetooth Headphones,Electronics,1,2499
+08/08/2023,Desk Organizer,Stationery,2,499
+08/08/2023,Water Bottle,Home & Kitchen,2,599
+08/08/2023,Gel Pen Set,Stationery,1,149
+08/08/2023,Dumbbell Set,Sports,1,2999
+08/08/2023,Water Bottle,Home & Kitchen,2,599
+08/08/2023,Notebook Pack,Stationery,1,249
+08/08/2023,Water Bottle,Home & Kitchen,4,599
+08/08/2023,Running Shoes,Sports,2,3499
+08/08/2023,Power Bank,Electronics,4,1499
+08/08/2023,Yoga Mat,Sports,2,899
+09/08/2023,Water Bottle,Home & Kitchen,3,599
+09/08/2023,Laptop Stand,Electronics,2,1199
+09/08/2023,Water Bottle,Home & Kitchen,1,599
+09/08/2023,Bluetooth Headphones,Electronics,3,2499
+09/08/2023,Running Shoes,Sports,3,3499
+09/08/2023,Gel Pen Set,Stationery,2,149
+09/08/2023,Notebook Pack,Stationery,3,249
+10/08/2023,Yoga Mat,Sports,3,899
+10/08/2023,Desk Organizer,Stationery,2,499
+10/08/2023,Gel Pen Set,Stationery,2,149
+10/08/2023,Yoga Mat,Sports,2,899
+10/08/2023,Gel Pen Set,Stationery,1,149
+10/08/2023,Notebook Pack,Stationery,3,249
+10/08/2023,Yoga Mat,Sports,2,899
+10/08/2023,Water Bottle,Home & Kitchen,4,599
+10/08/2023,Dumbbell Set,Sports,2,2999
+10/08/2023,Smartphone Case,Electronics,2,399
+10/08/2023,Yoga Mat,Sports,4,899
+11/08/2023,Lunch Box,Home & Kitchen,1,699
+11/08/2023,Water Bottle,Home & Kitchen,3,599
+11/08/2023,Wireless Mouse,Electronics,4,799
+11/08/2023,Smartphone Case,Electronics,4,399
+11/08/2023,Notebook Pack,Stationery,2,249
+11/08/2023,Bluetooth Headphones,Electronics,4,2499
+11/08/2023,Office Chair,Furniture,3,6999
+11/08/2023,Gel Pen Set,Stationery,2,149
+11/08/2023,Bookshelf,Furniture,1,5499
+12/08/2023,Water Bottle,Home & Kitchen,2,599
+12/08/2023,Power Bank,Electronics,2,1499
+12/08/2023,Water Bottle,Home & Kitchen,4,599
+13/08/2023,Notebook Pack,Stationery,1,249
+13/08/2023,Wireless Mouse,Electronics,2,799
+13/08/2023,Coffee Mug,Home & Kitchen,3,349
+13/08/2023,Smartphone Case,Electronics,3,399
+13/08/2023,Water Bottle,Home & Kitchen,1,599
+13/08/2023,Smartphone Case,Electronics,4,399
+13/08/2023,Lunch Box,Home & Kitchen,1,699
+13/08/2023,Study Desk,Furniture,3,8999
+13/08/2023,Yoga Mat,Sports,2,899
+13/08/2023,Notebook Pack,Stationery,2,249
+13/08/2023,Bluetooth Headphones,Electronics,3,2499
+13/08/2023,Notebook Pack,Stationery,4,249
+13/08/2023,Dumbbell Set,Sports,2,2999
+14/08/2023,Wireless Mouse,Electronics,4,799
+14/08/2023,Dumbbell Set,Sports,4,2999
+14/08/2023,Power Bank,Electronics,3,1499
+14/08/2023,Water Bottle,Home & Kitchen,2,599
+14/08/2023,Gel Pen Set,Stationery,4,149
+14/08/2023,Gel Pen Set,Stationery,4,149
+14/08/2023,Water Bottle,Home & Kitchen,4,599
+14/08/2023,Running Shoes,Sports,4,3499
+14/08/2023,Gel Pen Set,Stationery,3,149
+14/08/2023,Desk Organizer,Stationery,4,499
+14/08/2023,Smartphone Case,Electronics,2,399
+15/08/2023,Yoga Mat,Sports,4,899
+15/08/2023,Coffee Mug,Home & Kitchen,4,349
+15/08/2023,Wireless Mouse,Electronics,1,799
+15/08/2023,Gel Pen Set,Stationery,4,149
+15/08/2023,Gel Pen Set,Stationery,3,149
+15/08/2023,Notebook Pack,Stationery,2,249

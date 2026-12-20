@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4f46e5">
+  <title>Sign in · SALES ANALYTICS AND BUSINESS INTELLIGENCE</title>
+  <script src="js/theme-init.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body class="auth-body">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol>
+      <symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8m-6 0h6v6"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 4.500-3.400 8-8 9-4.600-1-8-4.500-8-9V6z"/><path d="m8.500 12 2.500 2.500 5-5"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M4 19h16"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.900 4.900l1.400 1.400m11.400 11.400 1.400 1.400M2 12h2m16 0h2M4.900 19.100l1.400-1.400m11.400-11.400 1.400-1.400"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.500-7 10-7 10 7 10 7-3.500 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M3 3l18 18M10.600 5.100A9.500 9.500 0 0 1 12 5c6.500 0 10 7 10 7a17 17 0 0 1-3.100 4M6.600 6.600A17 17 0 0 0 2 12s3.500 7 10 7a9.600 9.600 0 0 0 4.200-1M9.900 9.900a3 3 0 0 0 4.200 4.200"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="m12 3 10 18H2zM12 10v5m0 3h.01"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#authMain">Skip to sign in</a>
+  <div class="auth-shell">
+    <!-- ============ Left: what the product does ============ -->
+    <aside class="auth-hero" aria-label="About SALES ANALYTICS AND BUSINESS INTELLIGENCE">
+      <div class="brand"><span class="logo"><svg class="ic"><use href="#i-grid"/></svg></span><span>Smart Sales<small>Analytics</small></span></div>
+      <div class="hero-copy">
+        <h1>Turn raw sales files into clear business decisions.</h1>
+        <p>Upload a CSV or Excel file and get KPIs, trends, anomalies, forecasts and plain-language recommendations in seconds.</p>
+        <ul class="hero-points">
+          <li><span class="hp-ic"><svg class="ic"><use href="#i-trend"/></svg></span><span><strong>Interactive dashboard</strong><br>Click any chart to filter everything at once.</span></li>
+          <li><span class="hp-ic"><svg class="ic"><use href="#i-download"/></svg></span><span><strong>Ready-to-share reports</strong><br>Download a PDF business report or Excel results.</span></li>
+          <li><span class="hp-ic"><svg class="ic"><use href="#i-shield"/></svg></span><span><strong>Private by design</strong><br>Your files and analyses are only visible to you.</span></li>
+        </ul>
+      </div>
+      <svg class="hero-art" viewBox="0 0 320 90" aria-hidden="true" focusable="false">
+        <g fill="currentColor" opacity=".16"><rect x="6" y="52" width="26" height="34" rx="5"/><rect x="44" y="38" width="26" height="48" rx="5"/><rect x="82" y="46" width="26" height="40" rx="5"/><rect x="120" y="24" width="26" height="62" rx="5"/><rect x="158" y="32" width="26" height="54" rx="5"/><rect x="196" y="14" width="26" height="72" rx="5"/><rect x="234" y="22" width="26" height="64" rx="5"/><rect x="272" y="4" width="26" height="82" rx="5"/></g>
+        <path d="M19 46 57 30l38 6 38-22 38 8 38-20 38 6 38-18" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>
+      </svg>
+      <p class="hero-foot">BCA major project</p>
+    </aside>
+
+    <!-- ============ Right: forms ============ -->
+    <main class="auth-main" id="authMain">
+      <button type="button" class="icon-btn auth-theme" id="themeBtn" aria-label="Switch to dark theme" aria-pressed="false" title="Switch between dark and light theme"><svg class="ic" id="themeIcon"><use href="#i-moon"/></svg></button>
+
+      <div class="auth-card">
+        <div class="auth-brand-sm"><span class="logo"><svg class="ic"><use href="#i-grid"/></svg></span><strong>SALES ANALYTICS AND BUSINESS INTELLIGENCE</strong></div>
+
+        <div class="auth-tabs" role="tablist" aria-label="Account">
+          <button type="button" role="tab" id="tabLogin" aria-controls="panelLogin" aria-selected="true">Sign in</button>
+          <button type="button" role="tab" id="tabSignup" aria-controls="panelSignup" aria-selected="false" tabindex="-1">Create account</button>
+          <span class="tab-ink" aria-hidden="true"></span>
+        </div>
+
+        <div id="authNotice" class="notice hidden" role="status"></div>
+
+        <!-- ---------- Sign in ---------- -->
+        <section id="panelLogin" role="tabpanel" aria-labelledby="tabLogin">
+          <h2 class="auth-title">Welcome back</h2>
+          <p class="auth-sub">Sign in to open your dashboards and reports.</p>
+          <form id="loginForm" novalidate autocomplete="on">
+            <div class="form-alert hidden" id="loginAlert" role="alert"></div>
+            <div class="field">
+              <label for="liEmail">Email</label>
+              <input id="liEmail" name="email" type="email" inputmode="email" autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="you@example.com" required aria-describedby="liEmailErr">
+              <p class="field-err" id="liEmailErr" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <div class="label-row"><label for="liPass">Password</label><button type="button" class="link-btn" id="forgotBtn" aria-expanded="false" aria-controls="forgotBox">Forgot password?</button></div>
+              <div class="pw-wrap">
+                <input id="liPass" name="password" type="password" autocomplete="current-password" placeholder="Your password" required aria-describedby="liPassErr liCaps">
+                <button type="button" class="pw-toggle" data-for="liPass" aria-label="Show password" aria-pressed="false"><svg class="ic"><use href="#i-eye"/></svg></button>
+              </div>
+              <p class="caps hidden" id="liCaps"><svg class="ic sm"><use href="#i-alert"/></svg> Caps Lock is on</p>
+              <p class="field-err" id="liPassErr" aria-live="polite"></p>
+            </div>
+            <div class="help-box hidden" id="forgotBox">
+              <svg class="ic sm"><use href="#i-info"/></svg>
+              <div>There is no email service in this project, so passwords are reset by whoever runs the app. On the server run:<br><code>npm run users -- reset-password your@email.com NewPassword1</code><br>then restart the app. You can also create a new account.</div>
+            </div>
+            <label class="check"><input type="checkbox" id="liRemember" checked> Keep me signed in on this device</label>
+            <button class="btn primary block" type="submit" id="loginBtn"><span class="btn-label">Sign in</span></button>
+          </form>
+          <p class="switch-line">New here? <button type="button" class="link-btn" data-go="signup">Create a free account</button></p>
+        </section>
+
+        <!-- ---------- Sign up ---------- -->
+        <section id="panelSignup" role="tabpanel" aria-labelledby="tabSignup" class="hidden">
+          <h2 class="auth-title">Create your account</h2>
+          <p class="auth-sub">It takes about 20 seconds. No email verification needed.</p>
+          <form id="signupForm" novalidate autocomplete="on">
+            <div class="form-alert hidden" id="signupAlert" role="alert"></div>
+            <div class="field">
+              <label for="suName">Full name</label>
+              <input id="suName" name="name" type="text" autocomplete="name" placeholder="Your name" maxlength="60" required aria-describedby="suNameErr">
+              <p class="field-err" id="suNameErr" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="suEmail">Email</label>
+              <input id="suEmail" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com" required aria-describedby="suEmailErr">
+              <p class="field-err" id="suEmailErr" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="suPass">Password</label>
+              <div class="pw-wrap">
+                <input id="suPass" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" required aria-describedby="suPassErr pwMeterText pwRules">
+                <button type="button" class="pw-toggle" data-for="suPass" aria-label="Show password" aria-pressed="false"><svg class="ic"><use href="#i-eye"/></svg></button>
+              </div>
+              <div class="meter" id="pwMeter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <p class="meter-text" id="pwMeterText" aria-live="polite">Use 8+ characters with letters and numbers.</p>
+              <ul class="rules" id="pwRules" aria-label="Password requirements">
+                <li data-rule="len"><svg class="ic sm"><use href="#i-check"/></svg>8 or more characters</li>
+                <li data-rule="letter"><svg class="ic sm"><use href="#i-check"/></svg>A letter</li>
+                <li data-rule="num"><svg class="ic sm"><use href="#i-check"/></svg>A number</li>
+              </ul>
+              <p class="field-err" id="suPassErr" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="suPass2">Confirm password</label>
+              <div class="pw-wrap">
+                <input id="suPass2" name="confirm" type="password" autocomplete="new-password" placeholder="Type it again" required aria-describedby="suPass2Err">
+                <button type="button" class="pw-toggle" data-for="suPass2" aria-label="Show password" aria-pressed="false"><svg class="ic"><use href="#i-eye"/></svg></button>
+              </div>
+              <p class="field-err" id="suPass2Err" aria-live="polite"></p>
+            </div>
+            <button class="btn primary block" type="submit" id="signupBtn"><span class="btn-label">Create account</span></button>
+            <p class="fine">Passwords are stored as one-way hashes. Your uploaded files are visible only to you.</p>
+          </form>
+          <p class="switch-line">Already have an account? <button type="button" class="link-btn" data-go="login">Sign in</button></p>
+        </section>
+      </div>
+      <p class="auth-footer">Smart Sales Data Analytics and Business Recommendation System</p>
+    </main>
+  </div>
+  <script src="js/auth.js"></script>
+</body>
+</html>

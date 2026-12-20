@@ -1,0 +1,34 @@
+{
+  "name": "smart-sales-analytics",
+  "version": "5.0.0",
+  "description": "Smart Sales Data Analytics and Business Recommendation System - Node.js + Python + PostgreSQL (BCA major project)",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "python tests/run_all.py",
+    "test:api": "node tests/test_node_api.js",
+    "test:ui": "node tests/ui_jsdom_test.js",
+    "test:auth": "node tests/test_auth.js",
+    "users": "node server/users-cli.js",
+    "db:setup": "node server/db-cli.js setup",
+    "db:seed": "node server/db-cli.js seed",
+    "db:reset": "node server/db-cli.js reset",
+    "db:status": "node server/db-cli.js status",
+    "db:docs": "node server/db-cli.js docs",
+    "test:db": "python tests/test_database.py",
+    "test:library": "node tests/test_library_api.js",
+    "test:ui-library": "node tests/ui_library_test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "pg": "^8.13.1"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}
